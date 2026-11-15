@@ -1,0 +1,13 @@
+{
+ "by": "編輯",
+ "lead": [
+  "今天三榜最值得注意的變化在 GitHub：榜單由 10 筆增為 13 筆，昨日榜首 meta/astryx 退到第 10，但今日 +1,830 仍是全榜最高。HuggingFace 榜首 xtools-at 的 DeepSeek-V4-Pro uncensored 版由 1985 升到 <span class=\"em\">2910 分</span>，是前十漲幅最大的一筆。Artificial Analysis 前十名次與分數跟昨日相同，但 Gemini 4 Carbon (High) 的價格由 $4 / $20 降為 $2 / $10。",
+  "HuggingFace 前十 <span class=\"em\">1 進 1 出</span>：Comfy-Org/MiniMax-H3-Image 以 274 分新進第 9，下載 835.6K，與第 2 的 MiniMax-H3-Image 同一個基底模型；退場的是昨日第 5 的 moonshotai/Kimi-K3.1-Pro（406.5 分）。名次上升的有 NousResearch/Arete-27B（第 4 升第 3）、Qwen/Qwen3.8-27B（第 9 升第 6）、ccore/Qwen3.5-4B-3D-Coder（第 10 升第 8）；後退的是 speridlabs/idol（第 3 退第 4）與 ricursiveAI/Ripple-65B-Preview（第 7 退第 10，393 掉到 249）。",
+  "GitHub 榜 <span class=\"em\">8 進 5 出</span>，長度由 10 筆增為 13 筆：新榜首是 GoogleChrome/modern-web-guidance-src（今日 +739），第 2 為 openai/codex-security（+643）；新進的還有 nvm-sh/nvm、pookjw/HermesEnabler、QwenLM/qwen-code、ashhart/TensorFold、nodejs/node、CopilotKit/OpenBot、Alishahryar1/free-claude-code 與 ggml-org/llama.cpp。退場的是 ZhuLinsen/daily_stock_analysis、shadcn/improve、vercel-labs/agent-browser、homeassistant-ai/ha-mcp 與 TheAlgorithms/Java。Artificial Analysis 今日 5 則事件皆為新模型：Google 的 Gemini 4 Hydrogen 四個檔位（II 26.9 至 53.9）與中國移動的 JT-4.1 Flash 236B A21B（II 19.0）。"
+ ],
+ "boards": {
+  "hf": "榜首 xtools-at 的 DeepSeek-V4-Pro uncensored 版由 1985 分升到 2910，漲約四成六。Comfy-Org/MiniMax-H3-Image 以 274 分新進第 9，與第 2 同一個基底模型。",
+  "gh": "榜單由 10 筆增為 13 筆，第 1 換成 GoogleChrome 的 modern-web-guidance-src（+739），meta/astryx 退到第 10，但 +1,830 仍是全榜最高。",
+  "aa": "前十名次與分數跟昨日相同，Claude Fable 5.2 (Max) 以 64.56 居首。Gemini 4 Carbon (High) 價格由 $4 / $20 降為 $2 / $10；今日 5 則事件全是新模型。"
+ }
+}

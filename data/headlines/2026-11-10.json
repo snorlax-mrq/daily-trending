@@ -1,0 +1,13 @@
+{
+ "by": "編輯",
+ "lead": [
+  "今天三榜有兩榜換人坐首位：GitHub 由 anthropics/skills 以 <span class=\"em\">+1,038 stars</span> 攻頂，Artificial Analysis 被 Claude Fable 5.2 的三個變體整排插進前三，最高 Intelligence Index 64.6。HuggingFace 的 speridlabs/idol 仍以 847 分連三天第 1，但第 2 的 uncensored 版 DeepSeek-V4-Pro 追到 822，差距由 118 縮到 25。增速榜由 morluto/rea 以每日 3,417.6 顆星領先。",
+  "HuggingFace 前十 <span class=\"em\">1 進 1 出</span>：nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B 以 250 分新進第 10，10/07 發布、下載 70K；退場的是昨天第 9 的 FusionCow/Sulphur-3。往回爬的是 NousResearch/Arete-27B（第 10 到第 7，277 升到 347）與 ricursiveAI/Ripple-65B-Preview（第 5 到第 4，390 升到 436）；往下的是 ccore/Qwen3.5-4B-3D-Coder（第 4 到第 6，390 掉到 350）與 Qwen/Qwen3.8-27B（第 7 到第 9）。",
+  "GitHub 榜由 9 筆回到 11 筆，今日星數最高的是第 3 的 sherlock-project/sherlock <span class=\"em\">+4,267 stars</span>，第 2 的 meta/astryx +3,278、第 11 的 milind-soni/OpenMausBot +1,587 也都破千；新進 4 筆是 garrytan/gbrain、ruvnet/RuView、ZhuLinsen/daily_stock_analysis 與 homeassistant-ai/ha-mcp，退場的是 dsx-ai-factory/nvke 與 ranxianglei/billion-context。Artificial Analysis 今日 11 則事件，Claude Fable 5.2 一次補上五個推理檔位，把 Gemini 4 Carbon (High) 從第 1 擠到第 4。"
+ ],
+ "boards": {
+  "hf": "speridlabs/idol 以 847 分連三天第 1，第 2 的 DeepSeek-V4-Pro uncensored 版升到 822，差距由 118 縮到 25。第 10 換成 Nemotron-3.5-Transcribe-30B-A4B，250 分。",
+  "gh": "榜單由 9 筆回到 11 筆，anthropics/skills 以 +1,038 stars 從第 7 升上首位，sherlock 退到第 3。新進 gbrain、RuView 等 4 筆，今日星數最高仍是 sherlock 的 +4,267。",
+  "aa": "Claude Fable 5.2 五個推理檔位同時上架，Max、Xhigh、High 佔住前三，Intelligence Index 最高 64.6。原本第 1 的 Gemini 4 Carbon (High) 60.03 退到第 4。今日共 11 則事件。"
+ }
+}

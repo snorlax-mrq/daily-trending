@@ -1,0 +1,13 @@
+{
+ "by": "編輯",
+ "lead": [
+  "今天三榜最值得注意的是 HuggingFace 榜首的熱度幾乎翻倍：xtools-at 的 DeepSeek-V4-Pro uncensored 版由 928 升到 <span class=\"em\">1985 分</span>，同時 MiniMaxAI/MiniMax-H3-Image 從第 7 跳到第 2。GitHub 榜長度由 12 筆縮到 10 筆，meta/astryx 仍居首，但今日 +2,776，低於昨日的 +3,108。Artificial Analysis 前十的名次與分數跟昨日一模一樣。",
+  "HuggingFace 前十今天 <span class=\"em\">沒有任何項目進出</span>，是同一批 10 個模型重排名次：MiniMax-H3-Image 由第 7 升到第 2（364 升 679），NousResearch/Arete-27B 由第 6 升到第 4（387 升 413）。退步的是 speridlabs/idol（第 2 退到第 3，924 掉到 489.5）、moonshotai/Kimi-K3.1-Pro（第 3 退到第 5，616 掉到 406.5）與 ricursiveAI/Ripple-65B-Preview（第 4 退到第 7，465 掉到 393）。後段 Qwen/Qwen3.8-27B 與 ccore/Qwen3.5-4B-3D-Coder 互換第 9 與第 10。",
+  "GitHub 榜 <span class=\"em\">5 進 7 出</span>：新進的 ZhuLinsen/daily_stock_analysis 直接排第 2，另有 GoogleChrome/modern-web-guidance-src 第 3、shadcn/improve 第 4、openai/codex-security 第 9、TheAlgorithms/Java 第 10。退場的是 anthropics/skills、anthropics/claude-quickstarts、google-deepmind/mujoco、sherlock-project/sherlock、tokio-rs/topcoat、ranxianglei/billion-context 與 mattpocock/skills。今日星數最高的是第 7 的 we-promise/sure，+1,078。Artificial Analysis 今日 2 則事件，Databricks 上架 1 個模型、SambaNova 上架 2 個。"
+ ],
+ "boards": {
+  "hf": "榜首 xtools-at 的 DeepSeek-V4-Pro uncensored 版由 928 分升到 1985，是前十唯一接近翻倍的。MiniMax-H3-Image 由第 7 升到第 2，idol 退到第 3，前十沒有項目進出。",
+  "gh": "榜單由 12 筆縮到 10 筆。meta/astryx 守住第 1，今日 +2,776 低於昨日 +3,108；全榜今日星數最高是第 7 的 we-promise/sure，+1,078。新進 5 筆有 3 筆與 agent 技能相關。",
+  "aa": "前十的名次與分數跟昨天完全相同，Claude Fable 5.2 三個檔位仍佔前三，最高 64.56，Gemini 4 Carbon (High) 60.03 排第 4。今日 2 則事件都是供應商上架模型。"
+ }
+}

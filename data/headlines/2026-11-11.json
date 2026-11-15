@@ -1,0 +1,13 @@
+{
+ "by": "編輯",
+ "lead": [
+  "今天最值得注意的變化在 HuggingFace 榜首換人：xtools-at 的 uncensored 版 DeepSeek-V4-Pro 以 <span class=\"em\">928 分</span> 反超 speridlabs/idol 的 924，差距只剩 4 分。GitHub 由 meta/astryx 以今日 +3,108 stars 重回第 1，榜單長度從 11 筆增為 12 筆。Artificial Analysis 前十名次完全沒動，Claude Fable 5.2 (Max) 仍以 64.6 居首。增速榜第一仍是 morluto/rea，每日 3,277.4 顆星。",
+  "HuggingFace 前十 <span class=\"em\">1 進 1 出</span>：MiniMaxAI/MiniMax-H3-Image 以 364 分新進第 7，11/03 發布、下載 667；退場的是昨天第 10 的 NVIDIA-Nemotron-3.5-Transcribe-30B-A4B（250 分）。名次移動集中在後段：NousResearch/Arete-27B 由第 7 升到第 6（347 升 387），ccore/Qwen3.5-4B-3D-Coder 由第 6 退到第 9（350 掉到 332），Qwen/Qwen3.8-27B 退一名到第 10（318 未變），speridlabs/idol 則讓出首位。",
+  "GitHub 榜 <span class=\"em\">5 進 4 出</span>：新進的是 addyosmani/agent-skills、we-promise/sure、tokio-rs/topcoat、ranxianglei/billion-context 與 mattpocock/skills，退場的是 garrytan/gbrain、ruvnet/RuView、ZhuLinsen/daily_stock_analysis、milind-soni/OpenMausBot。今日星數最高為 meta/astryx +3,108，sherlock-project/sherlock +2,393 次之。Artificial Analysis 今日 5 則事件，含 DeepMind 多模態知識工作 benchmark 專文，以及 DigitalOcean、Inco、Amazon Bedrock、Zyphra 各上架 1 個模型。"
+ ],
+ "boards": {
+  "hf": "DeepSeek-V4-Pro 的 uncensored 版以 928 分攻上第 1，speridlabs/idol 924 分退居第 2，只差 4 分。第 7 由 MiniMax-H3-Image 以 364 分新進。",
+  "gh": "榜單由 11 筆增為 12 筆，meta/astryx 以今日 +3,108 stars 重回首位，anthropics/skills 升到 1,679 但排第 2。新進 5 筆中 3 筆是 agent skills 相關。",
+  "aa": "前十名次與昨日完全相同，Claude Fable 5.2 三個檔位佔住前三，最高 64.6，Gemini 4 Carbon (High) 60.03 仍是第 4。今日 5 則事件多為供應商上架新模型。"
+ }
+}

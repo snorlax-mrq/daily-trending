@@ -1,0 +1,13 @@
+{
+ "by": "編輯",
+ "lead": [
+  "今天三榜的變化都集中在換位上。HuggingFace 榜首 xtools-at 的 DeepSeek-V4-Pro uncensored 版由 2910 升到 <span class=\"em\">3346 分</span>，單日 +436，是前十最大漲幅；GitHub 榜第 1 換成阿里巴巴開源的 open-code-review；Artificial Analysis 前十名次與分數則完全沒動。",
+  "HuggingFace 前十 <span class=\"em\">2 進 2 出</span>：moonshotai/Kimi-K3.1-Pro 以 336 分新進第 8，Zyphra/ZONOS3-Mini 以 247 分新進第 10；退場的是 ccore/Qwen3.5-4B-3D-Coder 與 ricursiveAI/Ripple-65B-Preview。名次上升的有 Lightricks/LTX-2.5（第 5 升第 4）與 Qwen/Qwen3.8-27B（第 6 升第 5）；speridlabs/idol 由第 4 退到第 6，分數 425.5 掉到 385。",
+  "GitHub 榜長度由 13 筆減為 12 筆，<span class=\"em\">9 進 10 出</span>，新進的包括 alibaba/open-code-review、tailscale/tailcat、block/buzz 與 ChromeDevTools/chrome-devtools-mcp。Artificial Analysis 今日零變動，4 則事件都是新上架：Gemini 4 Argon (Medium)（II 47.6）、DeepSeek V4 Pro 0813 (High)（II 20.8），以及 Zyphra、Fireworks 各 1 個模型。"
+ ],
+ "boards": {
+  "hf": "榜首 xtools-at 的 DeepSeek-V4-Pro 由 2910 升到 3346，單日 +436，是今天漲幅最大的一筆。前十 2 進 2 出，Kimi-K3.1-Pro 與 ZONOS3-Mini 分居第 8、第 10。",
+  "gh": "榜單由 13 筆減為 12 筆，第 1 換成阿里巴巴的 open-code-review（今日 +215），昨榜首 modern-web-guidance-src 退到第 2，但 +1,925 仍是全榜最高，今日共 9 筆新進。",
+  "aa": "前十名次與分數跟昨日完全相同，Claude Fable 5.2 (Max) 以 64.56 居首。今日 4 則事件皆為新上架，Gemini 4 Argon (Medium) 的 II 為 47.6。"
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "GoogleChrome/modern-web-guidance-src": "Modern Web Guidance 的原始碼庫，收錄撰寫、校準與評測內容的程式碼與文件。它把 web 平台知識與瀏覽器相容資料包成 coding agent 技能，導向現代寫法。",
+ "shadcn/improve": "一個 agent skill，稽核整個 codebase 並替其他 agent 寫實作計畫。把讀懂程式庫、判斷該做什麼、寫規格交給最強的模型，執行交給較便宜的模型。",
+ "openai/codex-security": "OpenAI 的 Codex Security CLI 與 SDK，用來找出、驗證並修補程式碼漏洞。可掃指定路徑或 Git 變更，產生修補，並匯出 SARIF、JSON、CSV。",
+ "TheAlgorithms/Java": "Java 版演算法合集，把各式演算法用 Java 實作，供學習與教學使用。官方明講實作以理解為主，效率可能不如 Java 標準函式庫，另提供 Gitpod 一鍵線上環境。"
+}

@@ -504,7 +504,7 @@
      "rank": 13,
      "metric": 557,
      "kicker": "Rust",
-     "note": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+     "note": "用 ESP32 讀 WiFi 通道狀態資訊（CSI），把訊號擾動變成空間感測：隔牆偵測有沒有人、量呼吸與心跳、辨識走動與跌倒，全程不裝攝影機。內建 Home Assistant 與 Matter 整合。",
      "stats": {
       "stars": 101273,
       "forks": 13174,

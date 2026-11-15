@@ -1,0 +1,13 @@
+{
+ "by": "編輯",
+ "lead": [
+  "今天三個榜的節奏差很多。HuggingFace 榜首 xtools-at 的 DeepSeek-V4-Pro uncensored 版由 3346 升到 <span class=\"em\">4318 分</span>，單日 +972，是前十唯一的三位數漲幅；GitHub 榜第 1 換成 plannotator；Artificial Analysis 前十名次與分數跟昨日一模一樣。",
+  "HuggingFace 前十今天 <span class=\"em\">0 進 0 出</span>，變化全在換位：LTX-2.5 由第 4 升第 3，Qwen3.8-27B 第 5 升第 4，DavidAU 的 Qwen3.8 合體版第 7 跳到第 5，Comfy-Org/MiniMax-H3-Image 第 9 升第 8。往下走的是 NousResearch/Arete-27B，由第 3 退到第 7、分數從 448 掉到 349，Kimi-K3.1-Pro 也從第 8 退到第 9。",
+  "GitHub 榜由 12 筆增為 15 筆，<span class=\"em\">7 進 4 出</span>；昨榜首 open-code-review 退到第 5，plannotator 從第 6 攻上第 1，今日星數最高的是第 2 的 modern-web-guidance-src（+1,231）。Artificial Analysis 前十名次、分數與事件都沒有變動，Claude Fable 5.2 (Max) 仍以 64.56 居首。"
+ ],
+ "boards": {
+  "hf": "榜首 xtools-at 的 DeepSeek-V4-Pro 由 3346 升到 4318、單日 +972。前十 0 進 0 出，LTX-2.5 與 Qwen3.8-27B 各升一名，Arete-27B 由第 3 退到第 7、分數掉 99。",
+  "gh": "榜單由 12 筆增為 15 筆，第 1 換成 plannotator（今日 +408，由第 6 攻頂），昨榜首 open-code-review 退到第 5。今日星數最高是第 2 的 modern-web-guidance-src。",
+  "aa": "前十名次與分數跟昨日完全相同，Claude Fable 5.2 (Max) 以 64.56 居首，Gemini 4 Carbon (High) 以 60.03 排第 4。今日沒有任何新模型或供應商事件。"
+ }
+}

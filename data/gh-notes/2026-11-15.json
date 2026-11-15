@@ -1,0 +1,7 @@
+{
+ "dream-num/univer": "TypeScript 寫的 Office SDK，把試算表、文件與 PDF 的編輯嵌進自家產品。拆成 Web、Server、AI 三層，外掛可組成嵌入式編輯器，也能不開介面跑公式。",
+ "ag-ui-protocol/ag-ui": "開放、輕量的事件式協定，統一 AI agent 與前端應用的連線方式。agent 後端發出約 16 種標準事件，可走 SSE、WebSocket，與 MCP、A2A 互補。",
+ "JuliusBrussee/caveman": "coding agent 的 skill 兼 proxy，少說少讀省 token，程式碼不變。README 實測工作階段少 33.2% 輸入 token，54 次執行 18 題全對。",
+ "Tencent/LoopForge": "自架的協作工作區，團隊用 coding agent 交付軟體：交代需求後 Main Bot 開 Docker 沙箱、按角色分工並開 PR。跑順的流程可存成含人工核准的 SOP。",
+ "martin-olivier/airgorah": "Rust 加 GTK4 的 WiFi 安全稽核工具，可擷取流量、找出用戶端、執行解除認證攻擊，抓 handshake 後破解密碼。僅支援 Linux，網卡要能監聽與注入。"
+}

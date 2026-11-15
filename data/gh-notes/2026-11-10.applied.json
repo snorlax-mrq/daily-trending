@@ -1,0 +1,6 @@
+{
+ "garrytan/gbrain": "給現有 agent 一套自己掌握的記憶：以事實為單位連同來源儲存，可更正與撤回，多個 agent 共用。先從免金鑰的關鍵字檢索起步，需要時再加語意搜尋，也能用 MCP 對外開放。",
+ "ruvnet/RuView": "用 ESP32 讀 WiFi 通道狀態資訊（CSI），把訊號擾動變成空間感測：隔牆偵測有沒有人、量呼吸與心跳、辨識走動與跌倒，全程不裝攝影機。內建 Home Assistant 與 Matter 整合。",
+ "ZhuLinsen/daily_stock_analysis": "以 LLM 分析 A 股、港股、美股、日股、韓股與台股自選股，每天產出含評分、買賣點與風險警報的決策儀表板，推到 Telegram 與郵件。內建 AkShare、YFinance 免費行情源，零設定就能跑。",
+ "homeassistant-ai/ha-mcp": "讓 Claude、ChatGPT 等 AI 助理設定與自動化 Home Assistant 的 MCP 伺服器。建議以 HACS 整合安裝，伺服器在 HA 行程內執行，四種安裝型態功能一致，設定只要管理員存取權杖。"
+}

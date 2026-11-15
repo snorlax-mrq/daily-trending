@@ -1,0 +1,13 @@
+{
+ "by": "編輯",
+ "lead": [
+  "今天三榜最有意思的是 GitHub 又幾乎換了一輪：<span class=\"em\">15 筆裡有 9 筆是新面孔</span>，新進的大半是 agent skills 與 AI 工具，昨天還在榜上的 Rails、Rust、React、Angular、Symfony、VS Code、etcd、OpenSSL 全部退場。HuggingFace 也換人坐首位，speridlabs/idol 擠下連兩天第 1 的 Kimi-K3.1-Pro。Artificial Analysis 前十名次與分數原封不動。",
+  "HuggingFace 前十今天 <span class=\"em\">2 進 2 出</span>：xtools-at 的 DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic 直接排第 4，trendingScore 403；DavidAU 的 Qwen3.8-27B 混合版補上第 10，293。退場的是 nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B（昨第 8）與 AtomicChat 的 DeepSeek-V4.1-Flash GGUF（昨第 10）。Kimi-K3.1-Pro 讓出首位退到第 2，分數由 1,002 掉到 528.5；idol 由第 2 升上第 1，745 是前十唯一超過 700 的一筆。往下掉的還有 burner22/numbat（第 5 到第 7）與 FusionCow/Sulphur-3（第 6 到第 8）。",
+  "GitHub 今日星數最高的不是榜首：vercel-labs/agent-browser 以 +190 排第 1，但第 2 的 cloudflare/security-audit-skill 今日 <span class=\"em\">+2,085 stars</span>，第 9 的 milind-soni/OpenMausBot +1,955、第 8 的 sherlock-project/sherlock +1,766 也都破千。Artificial Analysis 前十名次、Intelligence Index 全部與昨天相同，Gemini 4 Carbon (High) 60.03 領先 Claude Opus 5.5 的 59.11，今日沒有新增事件。"
+ ],
+ "boards": {
+  "hf": "speridlabs/idol 以 745 的 trendingScore 升上首位，10/28 才發布就有 20.7K 下載與 1.1K 讚。連兩天第 1 的 Kimi-K3.1-Pro 退到第 2，分數由 1,002 掉到 528.5。",
+  "gh": "15 筆有 9 筆是新面孔，agent skills 類佔大宗。今日星數最高是第 2 的 cloudflare/security-audit-skill，+2,085，榜首 agent-browser 僅 +190。",
+  "aa": "前十名次與 Intelligence Index 跟昨天完全一致，Gemini 4 Carbon (High) 60.03 領先 Claude Opus 5.5 的 59.11。今日事件區沒有新增條目。"
+ }
+}

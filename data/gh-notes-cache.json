@@ -114,5 +114,249 @@
  "scenario-labs/skills": {
   "zh": "Scenario 的 Agent Skills，教 coding agent 經 MCP 產出圖像、影片與 3D 素材；另一組技能用來驅動 Blender、Unity。",
   "at": "2026-11-05"
+ },
+ "lz4/lz4": {
+  "zh": "無損壓縮演算法與 CLI：單核壓縮速度超過 500 MB/s，解壓達每秒數 GB。可用 acceleration 參數或 LZ4_HC 在速度與壓縮率之間取捨，兩者解壓一樣快。",
+  "at": "2026-11-06"
+ },
+ "google/skills": {
+  "zh": "Google 官方的 Agent Skills 合集，涵蓋 Google Cloud、Gemini、BigQuery 等產品。用 npx 安裝時可挑要裝哪些 skill、裝給哪個 agent。",
+  "at": "2026-11-06"
+ },
+ "vercel-labs/agent-browser": {
+  "zh": "以 Rust 寫的原生 CLI，讓 AI agent 一次一個指令操作瀏覽器。snapshot 把頁面轉成帶 @e1 ref 的文字，agent 按 ref 動作後重讀確認。",
+  "at": "2026-11-06"
+ },
+ "ConardLi/garden-skills": {
+  "zh": "給 Claude Code、Cursor、Codex 等 agent 用的 skills 合集，涵蓋網頁設計、知識檢索與圖片生成。其中 motion-showreel 以逐格管線輸出 MP4 與原始碼。",
+  "at": "2026-11-06"
+ },
+ "microsoft/VibeVoice": {
+  "zh": "微軟開源的語音 AI，VibeVoice-ASR 一次處理 60 分鐘音訊，輸出帶發言者、時間戳與內容的轉錄，支援 50 種以上語言，另有串流與 CPU 版。",
+  "at": "2026-11-06"
+ },
+ "zed-industries/zed": {
+  "zh": "由 Atom 與 Tree-sitter 作者打造的高效能多人協作編輯器，Rust 寫成。目前只在 macOS、Linux、Windows 提供下載，網頁版仍在討論。",
+  "at": "2026-11-07"
+ },
+ "rails/rails": {
+  "zh": "Ruby on Rails web 框架，照 MVC 分三層：資料表靠 Active Record，畫面用 Action View，請求由 Action Dispatch 路由。",
+  "at": "2026-11-07"
+ },
+ "mpv-player/mpv": {
+  "zh": "命令列影音播放器，支援多種檔案格式、編碼與字幕。畫面算繪走 shader 而非 GPU 固定功能硬體，硬體解碼預設不開，低功耗 GPU 可能卡頓。",
+  "at": "2026-11-07"
+ },
+ "rust-lang/rust": {
+  "zh": "Rust 的主要原始碼庫，含編譯器、標準函式庫與文件。型別系統與所有權模型在編譯期擋掉記憶體與執行緒安全問題，另附 Cargo、rustfmt、Clippy。",
+  "at": "2026-11-07"
+ },
+ "react/react": {
+  "zh": "建構使用者介面的 JavaScript 函式庫，採宣告式寫法與元件化設計，狀態改變就自動更新畫面。同一套寫法可搭配 React Native 做 App，也能在伺服器端算繪。",
+  "at": "2026-11-07"
+ },
+ "angular/angular": {
+  "zh": "Angular 官方 repo，用 TypeScript 建構行動與桌面 web 應用。README 指向 angular.dev 文件，另有 SSR、延遲載入與動畫等主題。",
+  "at": "2026-11-07"
+ },
+ "symfony/symfony": {
+  "zh": "PHP 的 web 與命令列應用框架，也提供可獨立重用的 PHP 元件，許多熱門專案都靠它。嚴格遵守語意化版本並固定發佈 LTS 版，用 Composer 安裝。",
+  "at": "2026-11-07"
+ },
+ "prometheus/prometheus": {
+  "zh": "CNCF 專案，定時從各 target 抓指標、評估規則並在條件成立時告警。差別在多維度資料模型與 PromQL 查詢語言，且單一節點自主運作，不靠分散式儲存。",
+  "at": "2026-11-07"
+ },
+ "microsoft/vscode": {
+  "zh": "Visual Studio Code 的開源 repo（Code - OSS），微軟與社群共同開發，公開 roadmap 與每月迭代計畫，以 MIT 釋出。市面版本再加微軟客製化。",
+  "at": "2026-11-07"
+ },
+ "nushell/nushell": {
+  "zh": "Nushell 是一套新型 shell，把指令輸出當成結構化表格處理。專案自稱已達最低可用品質，不少人拿來當日常主力，但部分指令仍可能不穩。",
+  "at": "2026-11-07"
+ },
+ "etcd-io/etcd": {
+  "zh": "Go 寫的分散式鍵值儲存，用 Raft 維護高可用複製日誌，常與 Kubernetes 搭配。README 標榜 gRPC API、自動 TLS，實測每秒 1 萬次寫入。",
+  "at": "2026-11-07"
+ },
+ "openssl/openssl": {
+  "zh": "OpenSSL 工具包，實作 TLS 1.3、DTLS 1.3 與 QUIC v1，底層是可獨立使用的通用密碼學函式庫，另含 FIPS 驗證模組。專案只發原始碼，不給官方二進位檔。",
+  "at": "2026-11-07"
+ },
+ "cloudflare/security-audit-skill": {
+  "zh": "把 coding agent 變成安全稽核員的 skill，分六階段跑偵察、覆蓋率導向獵漏、候選驗證與獨立複核。它是 Cloudflare 漏洞發掘系統的起點版本，重跑會累加紀錄。",
+  "at": "2026-11-07"
+ },
+ "astral-sh/ruff": {
+  "zh": "Rust 寫的 Python linter 與格式化工具，比 Flake8、Black 快 10 到 100 倍，內建 900 條以上規則，輸出與 Black 對齊。",
+  "at": "2026-11-07"
+ },
+ "anthropics/skills": {
+  "zh": "Anthropic 官方 Agent Skills 範例集，每個 skill 資料夾內含 SKILL.md，讓 Claude 依固定流程執行任務。也開源文件用的四組 skill。",
+  "at": "2026-11-08"
+ },
+ "meta/astryx": {
+  "zh": "Meta 內部用了八年的設計系統開源版，以 React 19 加 StyleX 提供 150 多個無障礙元件。元件能 swizzle 出原始碼，樣式也可用 Tailwind 覆寫。",
+  "at": "2026-11-08"
+ },
+ "sherlock-project/sherlock": {
+  "zh": "以使用者名稱跨社群平台追查同一個帳號，協助找出各網站上對應的個人頁面。是 Python 撰寫的命令列工具，本次抓不到 README，僅依原描述陳述。",
+  "at": "2026-11-08"
+ },
+ "milind-soni/OpenMausBot": {
+  "zh": "開源的 Grok Bot 替代品，把每個 bot 當成通訊錄聯絡人對話，各有模型、雲端電腦與連接的應用。本機優先，bot 直接跑機器上的 claude、codex CLI。",
+  "at": "2026-11-08"
+ },
+ "tailwindlabs/tailwindcss": {
+  "zh": "以 utility class 為核心的 CSS 框架，讓開發者用現成的小類別快速組出客製化介面。README 本身相當精簡，主要導向官網文件與 GitHub 討論區。",
+  "at": "2026-11-08"
+ },
+ "mbillow/localthings": {
+  "zh": "把三星家電接進 Home Assistant 的本機整合，設定後只在家用網路與電器通訊，不再連三星伺服器。支援洗衣機、冷氣、冰箱等 2022 年後機型，靠 IP 辨識型號。",
+  "at": "2026-11-08"
+ },
+ "ranxianglei/billion-context": {
+  "zh": "夾在 agent 與模型 API 之間的上下文壓縮外掛，主打 100K 視窗就夠、token 少 5 倍、單一 session 跑一個月。附論文與 benchmark 評測。",
+  "at": "2026-11-08"
+ },
+ "dsx-ai-factory/nvke": {
+  "zh": "在你的 NVIDIA GPU 裸機上提供託管 Kubernetes 服務的管理平面，每個工作負載叢集有自己的控制平面與節點池。目前是 preview 版，官方不建議上生產。",
+  "at": "2026-11-08"
+ },
+ "anthropics/claude-quickstarts": {
+  "zh": "Anthropic 官方 Claude API 範例集，收客服 agent、財務分析、computer use 等骨架。computer use 另附 macOS 原生版實務示範。",
+  "at": "2026-11-09"
+ },
+ "google-deepmind/mujoco": {
+  "zh": "Google DeepMind 的通用物理引擎，模擬多關節結構與接觸力學，供機器人與動畫研究使用。以 C API 搭配預先配置的低階結構換取效能，另附 Python 綁定。",
+  "at": "2026-11-09"
+ },
+ "garrytan/gbrain": {
+  "zh": "給現有 agent 一套自己掌握的記憶：以事實為單位連同來源儲存，可更正與撤回，多個 agent 共用。先從免金鑰的關鍵字檢索起步，需要時再加語意搜尋，也能用 MCP 對外開放。",
+  "at": "2026-11-10"
+ },
+ "ruvnet/RuView": {
+  "zh": "用 ESP32 讀 WiFi 通道狀態資訊（CSI），把訊號擾動變成空間感測：隔牆偵測有沒有人、量呼吸與心跳、辨識走動與跌倒，全程不裝攝影機。內建 Home Assistant 與 Matter 整合。",
+  "at": "2026-11-10"
+ },
+ "ZhuLinsen/daily_stock_analysis": {
+  "zh": "以 LLM 分析 A 股、港股、美股、日股、韓股與台股自選股，每天產出含評分、買賣點與風險警報的決策儀表板，推到 Telegram 與郵件。內建 AkShare、YFinance 免費行情源，零設定就能跑。",
+  "at": "2026-11-10"
+ },
+ "homeassistant-ai/ha-mcp": {
+  "zh": "讓 Claude、ChatGPT 等 AI 助理設定與自動化 Home Assistant 的 MCP 伺服器。建議以 HACS 整合安裝，伺服器在 HA 行程內執行，四種安裝型態功能一致，設定只要管理員存取權杖。",
+  "at": "2026-11-10"
+ },
+ "addyosmani/agent-skills": {
+  "zh": "把資深工程師的工作流程與品質關卡包成 agent skills，讓 AI 寫程式時每階段都照同一套規矩走。另有 9 個對應開發生命週期的 slash command。",
+  "at": "2026-11-11"
+ },
+ "we-promise/sure": {
+  "zh": "已停止開發的 Maybe Finance 之社群 fork，可用 Docker 自架的個人財務 App。除瀏覽器外也支援桌面版、手機 App、API 與 LLM agent。",
+  "at": "2026-11-11"
+ },
+ "tokio-rs/topcoat": {
+  "zh": "tokio 團隊的 Rust 全端框架，伺服器端渲染、不必另寫 API 層，元件可非同步直接查資料庫。另附 $(...) 讓互動在瀏覽器重跑，不需 wasm。",
+  "at": "2026-11-11"
+ },
+ "GoogleChrome/modern-web-guidance-src": {
+  "zh": "Modern Web Guidance 的原始碼庫，收錄撰寫、校準與評測內容的程式碼與文件。它把 web 平台知識與瀏覽器相容資料包成 coding agent 技能，導向現代寫法。",
+  "at": "2026-11-12"
+ },
+ "shadcn/improve": {
+  "zh": "一個 agent skill，稽核整個 codebase 並替其他 agent 寫實作計畫。把讀懂程式庫、判斷該做什麼、寫規格交給最強的模型，執行交給較便宜的模型。",
+  "at": "2026-11-12"
+ },
+ "openai/codex-security": {
+  "zh": "OpenAI 的 Codex Security CLI 與 SDK，用來找出、驗證並修補程式碼漏洞。可掃指定路徑或 Git 變更，產生修補，並匯出 SARIF、JSON、CSV。",
+  "at": "2026-11-12"
+ },
+ "TheAlgorithms/Java": {
+  "zh": "Java 版演算法合集，把各式演算法用 Java 實作，供學習與教學使用。官方明講實作以理解為主，效率可能不如 Java 標準函式庫，另提供 Gitpod 一鍵線上環境。",
+  "at": "2026-11-12"
+ },
+ "nvm-sh/nvm": {
+  "zh": "Node.js 版本管理器，用 POSIX 相容的 shell 腳本寫成，一行指令就能安裝與切換多個 node 版本，每人各自安裝、每個 shell 各自啟用。",
+  "at": "2026-11-13"
+ },
+ "pookjw/HermesEnabler": {
+  "zh": "讓任何 Apple Watch 都能啟用 Hermès 錶面的小工具，以 IPA 側載安裝，README 明講只支援 watchOS 27.0 至 27.3 beta 1。",
+  "at": "2026-11-13"
+ },
+ "QwenLM/qwen-code": {
+  "zh": "開源的 AI coding agent，終端機之外也支援編輯器、桌面、瀏覽器與聊天介面。內建 Auto-Memory、SubAgents 與 MCP，可接多家模型 API。",
+  "at": "2026-11-13"
+ },
+ "ashhart/TensorFold": {
+  "zh": "以 Zig 寫成的 LLM 推論引擎，在 Apple Silicon 與 NVIDIA GPU 上直接跑 Metal 或 CUDA kernel，不必裝 Python 或 MLX。",
+  "at": "2026-11-13"
+ },
+ "nodejs/node": {
+  "zh": "Node.js 的官方源碼庫，跨平台開源的 JavaScript 執行環境本體。版本節奏：10 月開新分支跑 Alpha，隔年 4 月轉 Current，半年後進 LTS。",
+  "at": "2026-11-13"
+ },
+ "CopilotKit/OpenBot": {
+  "zh": "CopilotKit 推出的開源 AI 同事工作區，可自架、自選模型。每個 bot 有自己的瀏覽器、檔案與工具，動作先決定再執行並留下紀錄，另有簽章安裝檔。",
+  "at": "2026-11-13"
+ },
+ "Alishahryar1/free-claude-code": {
+  "zh": "把 Claude Code、Codex、Cline 等 12 種 harness 接到 61 家供應商的開源專案，每月可用 1.3B 以上免費 token，保留原生串流與工具呼叫。",
+  "at": "2026-11-13"
+ },
+ "ggml-org/llama.cpp": {
+  "zh": "用 C/C++ 實作的 LLM 推論引擎，目標是以最少設定在各種硬體上跑到頂尖效能。無外部依賴，Apple Silicon 原生支援，可量化到 1.5 bit。",
+  "at": "2026-11-13"
+ },
+ "alibaba/open-code-review": {
+  "zh": "阿里巴巴開源的 AI 程式碼審查 CLI，讀 Git diff 後交給能呼叫工具的 agent 逐行評論。官方基準稱同模型下精確率勝過通用 agent，token 只約九分之一。",
+  "at": "2026-11-14"
+ },
+ "backnotprop/plannotator": {
+  "zh": "本地瀏覽器上的審閱介面，把 agent 的計畫、HTML 與 diff 標註後回送。靠外掛與 hook 接入 Claude Code、Codex，並支援 Git 與 PR 審查。",
+  "at": "2026-11-14"
+ },
+ "louislam/uptime-kuma": {
+  "zh": "自架的服務監控工具，可檢查 HTTP、TCP、Ping、DNS 與 Docker 容器。20 秒間隔、90 多種通知、多個狀態頁，Docker 或 PM2 安裝。",
+  "at": "2026-11-14"
+ },
+ "block/buzz": {
+  "zh": "可自架的協作空間，讓人與 agent 待在同一房間。底層是 Nostr relay，訊息、審核與 git 事件都是同一份事件日誌裡的簽章事件，agent 有自己的金鑰。",
+  "at": "2026-11-14"
+ },
+ "tradermonty/claude-trading-skills": {
+  "zh": "給時間有限的個人投資者用的 Claude Skills 工具包，含市場分析、技術圖表、經濟行事曆與選股。重點在建立檢視與風控紀律，不做訊號服務。",
+  "at": "2026-11-14"
+ },
+ "tailscale/tailcat": {
+  "zh": "把 Tailscale 開源元件做成 netcat，只走資料平面、不經控制平面。兩端靠 DERP 打通後以 WireGuard 加密直連，免帳號也免 root。",
+  "at": "2026-11-14"
+ },
+ "Likely7/Veyra-NRVideo": {
+  "zh": "Windows 上的即時 GPU 影像增強播放器，整合超解析、降噪、HDR 與補幀，可吃本地影片、擷取卡與串流。以 C++ 與 DirectX 12 寫成。",
+  "at": "2026-11-14"
+ },
+ "ChromeDevTools/chrome-devtools-mcp": {
+  "zh": "讓編碼 agent 透過 MCP 或 CLI 操作並檢視真實的 Chrome，可錄效能軌跡、分析網路請求與主控台訊息。底層用 puppeteer 自動等待動作。",
+  "at": "2026-11-14"
+ },
+ "dream-num/univer": {
+  "zh": "TypeScript 寫的 Office SDK，把試算表、文件與 PDF 的編輯嵌進自家產品。拆成 Web、Server、AI 三層，外掛可組成嵌入式編輯器，也能不開介面跑公式。",
+  "at": "2026-11-15"
+ },
+ "ag-ui-protocol/ag-ui": {
+  "zh": "開放、輕量的事件式協定，統一 AI agent 與前端應用的連線方式。agent 後端發出約 16 種標準事件，可走 SSE、WebSocket，與 MCP、A2A 互補。",
+  "at": "2026-11-15"
+ },
+ "JuliusBrussee/caveman": {
+  "zh": "coding agent 的 skill 兼 proxy，少說少讀省 token，程式碼不變。README 實測工作階段少 33.2% 輸入 token，54 次執行 18 題全對。",
+  "at": "2026-11-15"
+ },
+ "Tencent/LoopForge": {
+  "zh": "自架的協作工作區，團隊用 coding agent 交付軟體：交代需求後 Main Bot 開 Docker 沙箱、按角色分工並開 PR。跑順的流程可存成含人工核准的 SOP。",
+  "at": "2026-11-15"
+ },
+ "martin-olivier/airgorah": {
+  "zh": "Rust 加 GTK4 的 WiFi 安全稽核工具，可擷取流量、找出用戶端、執行解除認證攻擊，抓 handshake 後破解密碼。僅支援 Linux，網卡要能監聽與注入。",
+  "at": "2026-11-15"
  }
 }

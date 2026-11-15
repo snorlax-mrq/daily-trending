@@ -6,6 +6,9 @@
 //   bun run src/notion-items.ts --date 2026-11-02
 //   bun run src/notion-items.ts --dry
 // 前置: 先跑 src/notion-db.ts 建 DB（data/notion_items_db.json）
+//
+// 推送完後會掃尾：同一（日期×榜）裡、relation 指到的項目已不在本機快照的舊列
+// 會被清 relation＋封存（同日重跑 collect 後掉出榜的舊列，2026-11-03 HF 兩個 #10 的事故）。
 import { join } from "node:path";
 import { existsSync } from "node:fs";
 import { ROOT, listSnapshots, readSnapshot, type Board, type Item, type Snapshot } from "./lib.ts";
@@ -306,6 +309,71 @@ for (const board of ["hf", "gh", "aa"] as const) {
   console.log(`  實體：新增 ${local.created}｜更新 ${local.updated}｜未變 ${local.unchanged}`);
   console.log(`  觀測：新增 ${stats.obsCreated - ob0.obsCreated}｜更新 ${stats.obsUpdated - ob0.obsUpdated}`);
 }
+
+// ── 4. 掃尾：封存「該日該榜有列、但快照裡已不存在」的觀測 ──
+// 推送只 upsert（key＝日期|榜|id），同日重跑 collect 後掉出榜的舊列會留在 Notion，
+// 跟新列並存成聯集（2026-11-03 HF 兩個 #10），再被 export --write 寫回本機。
+// 只在該榜當天有 items 時掃：失敗日（error、items 空）或未上線的榜不清，避免誤刪。
+async function sweepStaleObservations(): Promise<number> {
+  const rows: any[] = [];
+  let cursor: string | undefined;
+  do {
+    const q = await api("POST", `/databases/${DB.obs}/query`, { page_size: 100, ...(cursor ? { start_cursor: cursor } : {}) });
+    rows.push(...(q.results ?? []).filter((r: any) => !r.archived));
+    cursor = q.has_more ? q.next_cursor : undefined;
+  } while (cursor);
+
+  // 實體 page id → 項目 id（用快取反查；解不回來的列也封存，因為合法觀測一定有 relation）
+  const pageToId = new Map<string, string>();
+  for (const board of ["hf", "gh", "aa"] as const)
+    for (const [id, v] of Object.entries(cache[board]!)) pageToId.set((v as { page: string }).page, id);
+  // obsMap 的 page → key 反查：封存後要把 key 清掉，免得之後 PATCH 到封存頁
+  const pageToKey = new Map(Object.entries(obsMap).map(([k, v]) => [v, k]));
+
+  // 期望值：每個（日期×榜）應有的項目 id 集合
+  const wantIds = new Map<string, Set<string>>();
+  for (const d of allDates) {
+    for (const board of ["hf", "gh", "aa"] as const) {
+      const items = snaps.get(d)!.boards[board]?.items ?? [];
+      if (!items.length) continue;
+      wantIds.set(`${d}|${board}`, new Set(items.map((i) => i.id)));
+    }
+  }
+
+  // Notion 現況：每個（日期×榜）的列與它指到的項目
+  const BOARD_PROP = { hf: "HF 模型", gh: "GitHub 專案", aa: "AA 模型" } as const;
+  const have = new Map<string, { rowId: string; itemId: string | null; board: "hf" | "gh" | "aa" }[]>();
+  for (const r of rows) {
+    const p = r.properties;
+    const date = p["日期"]?.date?.start as string | undefined;
+    const sel = p["榜單"]?.select?.name as string | undefined;
+    const board = sel === "HF" ? "hf" : sel === "GitHub" ? "gh" : sel === "AA" ? "aa" : null;
+    if (!date || !board) continue;
+    const rel = (p[BOARD_PROP[board]]?.relation ?? [])[0]?.id as string | undefined;
+    const key = `${date}|${board}`;
+    (have.get(key) ?? have.set(key, []).get(key)!).push({ rowId: r.id, itemId: rel ? pageToId.get(rel) ?? null : null, board });
+  }
+
+  let archived = 0;
+  for (const [key, list] of have) {
+    const want = wantIds.get(key);
+    if (!want) continue;
+    for (const { rowId, itemId, board } of list) {
+      if (itemId !== null && want.has(itemId)) continue;
+      console.log(`  🧹 封存過時觀測 ${key}（${itemId ?? "relation 無法解析"}）`);
+      if (!dry) {
+        await api("PATCH", `/pages/${rowId}`, { properties: { [BOARD_PROP[board]]: { relation: [] } }, archived: true });
+        const k2 = pageToKey.get(rowId);
+        if (k2) delete obsMap[k2];
+      }
+      archived++;
+    }
+  }
+  return archived;
+}
+
+const swept = await sweepStaleObservations();
+console.log(`\n🧹 掃尾：封存 ${swept} 列過時觀測${dry ? "（dry，未寫入）" : ""}`);
 
 await saveCache();
 if (dry) console.log("\n（dry run，未寫入 Notion）");

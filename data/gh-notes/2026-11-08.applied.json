@@ -1,0 +1,10 @@
+{
+ "anthropics/skills": "Anthropic 官方 Agent Skills 範例集，每個 skill 資料夾內含 SKILL.md，讓 Claude 依固定流程執行任務。也開源文件用的四組 skill。",
+ "meta/astryx": "Meta 內部用了八年的設計系統開源版，以 React 19 加 StyleX 提供 150 多個無障礙元件。元件能 swizzle 出原始碼，樣式也可用 Tailwind 覆寫。",
+ "sherlock-project/sherlock": "以使用者名稱跨社群平台追查同一個帳號，協助找出各網站上對應的個人頁面。是 Python 撰寫的命令列工具，本次抓不到 README，僅依原描述陳述。",
+ "milind-soni/OpenMausBot": "開源的 Grok Bot 替代品，把每個 bot 當成通訊錄聯絡人對話，各有模型、雲端電腦與連接的應用。本機優先，bot 直接跑機器上的 claude、codex CLI。",
+ "tailwindlabs/tailwindcss": "以 utility class 為核心的 CSS 框架，讓開發者用現成的小類別快速組出客製化介面。README 本身相當精簡，主要導向官網文件與 GitHub 討論區。",
+ "mbillow/localthings": "把三星家電接進 Home Assistant 的本機整合，設定後只在家用網路與電器通訊，不再連三星伺服器。支援洗衣機、冷氣、冰箱等 2022 年後機型，靠 IP 辨識型號。",
+ "ranxianglei/billion-context": "夾在 agent 與模型 API 之間的上下文壓縮外掛，主打 100K 視窗就夠、token 少 5 倍、單一 session 跑一個月。附論文與 benchmark 評測。",
+ "dsx-ai-factory/nvke": "在你的 NVIDIA GPU 裸機上提供託管 Kubernetes 服務的管理平面，每個工作負載叢集有自己的控制平面與節點池。目前是 preview 版，官方不建議上生產。"
+}

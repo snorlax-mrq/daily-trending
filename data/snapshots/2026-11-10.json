@@ -1,0 +1,718 @@
+{
+ "date": "2026-11-10",
+ "generatedAt": "2026-11-10T00:00:11.928Z",
+ "boards": {
+  "hf": {
+   "label": "HuggingFace",
+   "question": "哪個開源模型正在紅",
+   "source": "huggingface.co/api（trendingScore）",
+   "items": [
+    {
+     "id": "speridlabs/idol",
+     "name": "speridlabs/idol",
+     "url": "https://huggingface.co/speridlabs/idol",
+     "rank": 1,
+     "metric": 847,
+     "kicker": "3D 生成",
+     "note": "下載 24.7K · 讚 1.6K · 10/28 發布",
+     "stats": {
+      "downloads": 24747,
+      "downloadsAllTime": 24747,
+      "likes": 1625,
+      "tag": "3D 生成",
+      "pipeline": "image-to-3d",
+      "library": "idol",
+      "createdAt": "2026-10-28T15:55:17.000Z",
+      "lastModified": "2026-10-29T18:17:36.000Z",
+      "params": null,
+      "paramsText": "—",
+      "paramsActive": null,
+      "paramsActiveText": null,
+      "paramsSrc": null,
+      "paramsBreakdown": null,
+      "license": "Apache-2.0",
+      "langs": null,
+      "quant": null,
+      "baseModel": null,
+      "detail": "Apache-2.0"
+     }
+    },
+    {
+     "id": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
+     "name": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
+     "url": "https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
+     "rank": 2,
+     "metric": 822,
+     "kicker": "文字生成",
+     "note": "下載 11.8K · 讚 1K · 10/30 發布",
+     "stats": {
+      "downloads": 11755,
+      "downloadsAllTime": 11755,
+      "likes": 1037,
+      "tag": "文字生成",
+      "pipeline": "text-generation",
+      "library": "transformers",
+      "createdAt": "2026-10-30T10:21:29.000Z",
+      "lastModified": "2026-11-08T03:48:02.000Z",
+      "params": 9409813744,
+      "paramsText": "9.4B",
+      "paramsActive": null,
+      "paramsActiveText": null,
+      "paramsSrc": "safetensors",
+      "paramsBreakdown": "BF16 9.4B",
+      "license": "Apache-2.0",
+      "langs": "en zh ko ja es ru",
+      "quant": null,
+      "baseModel": "Jackrong/DeepSeek-V4-Pro-Qwen3.5-9B",
+      "detail": "總 9.4B（safetensors） · BF16 9.4B · Apache-2.0 · 6 語（英・中・韓・日・西・俄） · 基底 Jackrong/DeepSeek-V4-Pro-Qwen3.5-9B"
+     }
+    },
+    {
+     "id": "moonshotai/Kimi-K3.1-Pro",
+     "name": "moonshotai/Kimi-K3.1-Pro",
+     "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+     "rank": 3,
+     "metric": 588,
+     "kicker": "多模態理解",
+     "note": "下載 27.9K · 讚 1.8K · 11/02 發布",
+     "stats": {
+      "downloads": 27926,
+      "downloadsAllTime": 27926,
+      "likes": 1796,
+      "tag": "多模態理解",
+      "pipeline": "image-text-to-text",
+      "library": "transformers",
+      "createdAt": "2026-11-02T04:13:51.000Z",
+      "lastModified": "2026-11-05T07:11:43.000Z",
+      "params": 2780110363392,
+      "paramsText": "2.8T",
+      "paramsActive": null,
+      "paramsActiveText": null,
+      "paramsSrc": "safetensors",
+      "paramsBreakdown": "UINT8 2.7T · BF16 57.4B · FP32 11.1M",
+      "license": "自訂",
+      "langs": null,
+      "quant": "8-bit",
+      "baseModel": null,
+      "detail": "總 2.8T（safetensors） · UINT8 2.7T · BF16 57.4B · FP32 11.1M · 8-bit · 自訂"
+     }
+    },
+    {
+     "id": "ricursiveAI/Ripple-65B-Preview",
+     "name": "ricursiveAI/Ripple-65B-Preview",
+     "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview",
+     "rank": 4,
+     "metric": 436,
+     "kicker": "其他",
+     "note": "下載 5.8K · 讚 453 · 11/04 發布",
+     "stats": {
+      "downloads": 5835,
+      "downloadsAllTime": 5835,
+      "likes": 453,
+      "tag": "其他",
+      "pipeline": null,
+      "library": null,
+      "createdAt": "2026-11-04T02:41:21.000Z",
+      "lastModified": "2026-11-06T19:26:32.000Z",
+      "params": 64782689360,
+      "paramsText": "64.8B",
+      "paramsActive": null,
+      "paramsActiveText": null,
+      "paramsSrc": "safetensors",
+      "paramsBreakdown": "BF16 64.8B",
+      "license": "Apache-2.0",
+      "langs": null,
+      "quant": null,
+      "baseModel": null,
+      "detail": "總 64.8B（safetensors） · BF16 64.8B · Apache-2.0"
+     }
+    },
+    {
+     "id": "Lightricks/LTX-2.5",
+     "name": "Lightricks/LTX-2.5",
+     "url": "https://huggingface.co/Lightricks/LTX-2.5",
+     "rank": 5,
+     "metric": 388,
+     "kicker": "圖生影片",
+     "note": "下載 2.7M · 讚 11.3K · 07/23 發布",
+     "stats": {
+      "downloads": 2720096,
+      "downloadsAllTime": 6304724,
+      "likes": 11261,
+      "tag": "圖生影片",
+      "pipeline": "image-to-video",
+      "library": "diffusion-single-file",
+      "createdAt": "2026-07-23T07:55:24.000Z",
+      "lastModified": "2026-10-11T07:00:53.000Z",
+      "params": null,
+      "paramsText": "—",
+      "paramsActive": null,
+      "paramsActiveText": null,
+      "paramsSrc": null,
+      "paramsBreakdown": null,
+      "license": "自訂",
+      "langs": "en de es fr ja ko zh it pt",
+      "quant": null,
+      "baseModel": null,
+      "detail": "自訂 · 9 語（英・德・西・法・日・韓…）"
+     }
+    },
+    {
+     "id": "ccore/Qwen3.5-4B-3D-Coder",
+     "name": "ccore/Qwen3.5-4B-3D-Coder",
+     "url": "https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder",
+     "rank": 6,
+     "metric": 350,
+     "kicker": "其他",
+     "note": "下載 289.5K · 讚 949 · 10/25 發布",
+     "stats": {
+      "downloads": 289466,
+      "downloadsAllTime": 289466,
+      "likes": 949,
+      "tag": "其他",
+      "pipeline": null,
+      "library": null,
+      "createdAt": "2026-10-25T05:43:34.000Z",
+      "lastModified": "2026-11-06T01:12:46.000Z",
+      "params": 4539265536,
+      "paramsText": "4.5B",
+      "paramsActive": null,
+      "paramsActiveText": null,
+      "paramsSrc": "safetensors",
+      "paramsBreakdown": "FP16 4.5B",
+      "license": "Apache-2.0",
+      "langs": null,
+      "quant": "gguf",
+      "baseModel": "Qwen/Qwen3.5-4B",
+      "detail": "總 4.5B（safetensors） · FP16 4.5B · gguf · Apache-2.0 · 基底 Qwen/Qwen3.5-4B"
+     }
+    },
+    {
+     "id": "NousResearch/Arete-27B",
+     "name": "NousResearch/Arete-27B",
+     "url": "https://huggingface.co/NousResearch/Arete-27B",
+     "rank": 7,
+     "metric": 347,
+     "kicker": "文字生成",
+     "note": "下載 2.4K · 讚 362 · 11/06 發布",
+     "stats": {
+      "downloads": 2407,
+      "downloadsAllTime": 2407,
+      "likes": 362,
+      "tag": "文字生成",
+      "pipeline": "text-generation",
+      "library": null,
+      "createdAt": "2026-11-06T19:31:28.000Z",
+      "lastModified": "2026-11-06T21:04:27.000Z",
+      "params": 27356728560,
+      "paramsText": "27.4B",
+      "paramsActive": null,
+      "paramsActiveText": null,
+      "paramsSrc": "safetensors",
+      "paramsBreakdown": "BF16 27.4B",
+      "license": "Apache-2.0",
+      "langs": null,
+      "quant": null,
+      "baseModel": "Qwen/Qwen3.8-27B",
+      "detail": "總 27.4B（safetensors） · BF16 27.4B · Apache-2.0 · 基底 Qwen/Qwen3.8-27B"
+     }
+    },
+    {
+     "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+     "name": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+     "url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+     "rank": 8,
+     "metric": 341,
+     "kicker": "多模態理解",
+     "note": "下載 1.5M · 讚 2.8K · 09/01 發布",
+     "stats": {
+      "downloads": 1530688,
+      "downloadsAllTime": 4159879,
+      "likes": 2777,
+      "tag": "多模態理解",
+      "pipeline": "image-text-to-text",
+      "library": null,
+      "createdAt": "2026-09-01T07:01:09.000Z",
+      "lastModified": "2026-11-09T05:11:45.000Z",
+      "params": null,
+      "paramsText": "—",
+      "paramsActive": null,
+      "paramsActiveText": null,
+      "paramsSrc": null,
+      "paramsBreakdown": null,
+      "license": "Apache-2.0",
+      "langs": "en zh",
+      "quant": "gguf",
+      "baseModel": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusi…",
+      "detail": "gguf · Apache-2.0 · 2 語（英・中） · 基底 DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusi…"
+     }
+    },
+    {
+     "id": "Qwen/Qwen3.8-27B",
+     "name": "Qwen/Qwen3.8-27B",
+     "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+     "rank": 9,
+     "metric": 318,
+     "kicker": "多模態理解",
+     "note": "下載 7.5M · 讚 19.5K · 08/05 發布",
+     "stats": {
+      "downloads": 7508158,
+      "downloadsAllTime": 22038456,
+      "likes": 19486,
+      "tag": "多模態理解",
+      "pipeline": "image-text-to-text",
+      "library": "transformers",
+      "createdAt": "2026-08-05T08:22:59.000Z",
+      "lastModified": "2026-11-07T04:42:17.000Z",
+      "params": 27781427952,
+      "paramsText": "27.8B",
+      "paramsActive": null,
+      "paramsActiveText": null,
+      "paramsSrc": "safetensors",
+      "paramsBreakdown": "BF16 27.8B",
+      "license": "Apache-2.0",
+      "langs": null,
+      "quant": null,
+      "baseModel": null,
+      "detail": "總 27.8B（safetensors） · BF16 27.8B · Apache-2.0"
+     }
+    },
+    {
+     "id": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+     "name": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+     "rank": 10,
+     "metric": 250,
+     "kicker": "語音辨識",
+     "note": "下載 70K · 讚 3.1K · 10/07 發布",
+     "stats": {
+      "downloads": 69992,
+      "downloadsAllTime": 70061,
+      "likes": 3123,
+      "tag": "語音辨識",
+      "pipeline": "automatic-speech-recognition",
+      "library": "nemo",
+      "createdAt": "2026-10-07T22:50:21.000Z",
+      "lastModified": "2026-10-29T23:04:39.000Z",
+      "params": 33697781029,
+      "paramsText": "33.7B",
+      "paramsActive": 4000000000,
+      "paramsActiveText": "4B",
+      "paramsSrc": "safetensors",
+      "paramsBreakdown": "BF16 33.6B · FP32 50.3M",
+      "license": "自訂",
+      "langs": "cs nl en fr de hi it ko pl pt ru sk es bg hr da et fi hu ja lv lt ro sl sv th tr uk ar bn zh el he id mr tl ta te vi",
+      "quant": null,
+      "baseModel": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-…",
+      "detail": "總 33.7B（safetensors）／啟用 4B · BF16 33.6B · FP32 50.3M · 自訂 · 39 語（cs・荷・英・法・德・印地…） · 基底 nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-…"
+     }
+    }
+   ],
+   "notes": [
+    "參數取自 repo 的 safetensors 索引（total 為該 repo 全部權重加總，同一 repo 放多種精度會重複計算）；沒有索引的 GGUF／diffusion repo 顯示「—」，避免從檔名亂猜。"
+   ]
+  },
+  "gh": {
+   "label": "GitHub",
+   "question": "開發者的注意力在哪",
+   "source": "github.com/trending（HTML）",
+   "items": [
+    {
+     "id": "anthropics/skills",
+     "name": "anthropics/skills",
+     "url": "https://github.com/anthropics/skills",
+     "rank": 1,
+     "metric": 1038,
+     "kicker": "Python",
+     "note": "Anthropic 官方 Agent Skills 範例集，每個 skill 資料夾內含 SKILL.md，讓 Claude 依固定流程執行任務。也開源文件用的四組 skill。",
+     "stats": {
+      "stars": 190926,
+      "forks": 22438,
+      "todayStars": 1038,
+      "lang": "Python"
+     }
+    },
+    {
+     "id": "meta/astryx",
+     "name": "meta/astryx",
+     "url": "https://github.com/meta/astryx",
+     "rank": 2,
+     "metric": 3278,
+     "kicker": "TypeScript",
+     "note": "Meta 內部用了八年的設計系統開源版，以 React 19 加 StyleX 提供 150 多個無障礙元件。元件能 swizzle 出原始碼，樣式也可用 Tailwind 覆寫。",
+     "stats": {
+      "stars": 19955,
+      "forks": 1521,
+      "todayStars": 3278,
+      "lang": "TypeScript"
+     }
+    },
+    {
+     "id": "sherlock-project/sherlock",
+     "name": "sherlock-project/sherlock",
+     "url": "https://github.com/sherlock-project/sherlock",
+     "rank": 3,
+     "metric": 4267,
+     "kicker": "Python",
+     "note": "以使用者名稱跨社群平台追查同一個帳號，協助找出各網站上對應的個人頁面。是 Python 撰寫的命令列工具，本次抓不到 README，僅依原描述陳述。",
+     "stats": {
+      "stars": 106969,
+      "forks": 12373,
+      "todayStars": 4267,
+      "lang": "Python"
+     }
+    },
+    {
+     "id": "google-deepmind/mujoco",
+     "name": "google-deepmind/mujoco",
+     "url": "https://github.com/google-deepmind/mujoco",
+     "rank": 4,
+     "metric": 574,
+     "kicker": "C++",
+     "note": "Google DeepMind 的通用物理引擎，模擬多關節結構與接觸力學，供機器人與動畫研究使用。以 C API 搭配預先配置的低階結構換取效能，另附 Python 綁定。",
+     "stats": {
+      "stars": 16892,
+      "forks": 1991,
+      "todayStars": 574,
+      "lang": "C++"
+     }
+    },
+    {
+     "id": "anthropics/claude-quickstarts",
+     "name": "anthropics/claude-quickstarts",
+     "url": "https://github.com/anthropics/claude-quickstarts",
+     "rank": 5,
+     "metric": 551,
+     "kicker": "Python",
+     "note": "Anthropic 官方 Claude API 範例集，收客服 agent、財務分析、computer use 等骨架。computer use 另附 macOS 原生版實務示範。",
+     "stats": {
+      "stars": 19999,
+      "forks": 3310,
+      "todayStars": 551,
+      "lang": "Python"
+     }
+    },
+    {
+     "id": "garrytan/gbrain",
+     "name": "garrytan/gbrain",
+     "url": "https://github.com/garrytan/gbrain",
+     "rank": 6,
+     "metric": 216,
+     "kicker": "TypeScript",
+     "note": "給現有 agent 一套自己掌握的記憶：以事實為單位連同來源儲存，可更正與撤回，多個 agent 共用。先從免金鑰的關鍵字檢索起步，需要時再加語意搜尋，也能用 MCP 對外開放。",
+     "stats": {
+      "stars": 32122,
+      "forks": 4764,
+      "todayStars": 216,
+      "lang": "TypeScript"
+     }
+    },
+    {
+     "id": "vercel-labs/agent-browser",
+     "name": "vercel-labs/agent-browser",
+     "url": "https://github.com/vercel-labs/agent-browser",
+     "rank": 7,
+     "metric": 916,
+     "kicker": "Rust",
+     "note": "以 Rust 寫的原生 CLI，讓 AI agent 一次一個指令操作瀏覽器。snapshot 把頁面轉成帶 @e1 ref 的文字，agent 按 ref 動作後重讀確認。",
+     "stats": {
+      "stars": 48442,
+      "forks": 3299,
+      "todayStars": 916,
+      "lang": "Rust"
+     }
+    },
+    {
+     "id": "ruvnet/RuView",
+     "name": "ruvnet/RuView",
+     "url": "https://github.com/ruvnet/RuView",
+     "rank": 8,
+     "metric": 172,
+     "kicker": "Rust",
+     "note": "用 ESP32 讀 WiFi 通道狀態資訊（CSI），把訊號擾動變成空間感測：隔牆偵測有沒有人、量呼吸與心跳、辨識走動與跌倒，全程不裝攝影機。內建 Home Assistant 與 Matter 整合。",
+     "stats": {
+      "stars": 103425,
+      "forks": 13403,
+      "todayStars": 172,
+      "lang": "Rust"
+     }
+    },
+    {
+     "id": "ZhuLinsen/daily_stock_analysis",
+     "name": "ZhuLinsen/daily_stock_analysis",
+     "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+     "rank": 9,
+     "metric": 506,
+     "kicker": "Python",
+     "note": "以 LLM 分析 A 股、港股、美股、日股、韓股與台股自選股，每天產出含評分、買賣點與風險警報的決策儀表板，推到 Telegram 與郵件。內建 AkShare、YFinance 免費行情源，零設定就能跑。",
+     "stats": {
+      "stars": 68814,
+      "forks": 56382,
+      "todayStars": 506,
+      "lang": "Python"
+     }
+    },
+    {
+     "id": "homeassistant-ai/ha-mcp",
+     "name": "homeassistant-ai/ha-mcp",
+     "url": "https://github.com/homeassistant-ai/ha-mcp",
+     "rank": 10,
+     "metric": 31,
+     "kicker": "Python",
+     "note": "讓 Claude、ChatGPT 等 AI 助理設定與自動化 Home Assistant 的 MCP 伺服器。建議以 HACS 整合安裝，伺服器在 HA 行程內執行，四種安裝型態功能一致，設定只要管理員存取權杖。",
+     "stats": {
+      "stars": 5945,
+      "forks": 293,
+      "todayStars": 31,
+      "lang": "Python"
+     }
+    },
+    {
+     "id": "milind-soni/OpenMausBot",
+     "name": "milind-soni/OpenMausBot",
+     "url": "https://github.com/milind-soni/OpenMausBot",
+     "rank": 11,
+     "metric": 1587,
+     "kicker": "TypeScript",
+     "note": "開源的 Grok Bot 替代品，把每個 bot 當成通訊錄聯絡人對話，各有模型、雲端電腦與連接的應用。本機優先，bot 直接跑機器上的 claude、codex CLI。",
+     "stats": {
+      "stars": 19641,
+      "forks": 2692,
+      "todayStars": 1587,
+      "lang": "TypeScript"
+     }
+    }
+   ],
+   "notes": [
+    "GitHub 依當日熱度決定榜單長度，今天 11 筆（不是固定 25 筆）。",
+    "「N stars today」是滾動窗估計值，不是當日累計：同一天抓兩次會變少（實測 1,723 → 1,527），而且它與榜單名次無關（六日實測 Spearman −0.07～−0.68）。要比較成長速度，請看下方的「增速」榜（本站自己量）。"
+   ]
+  },
+  "aa": {
+   "label": "Artificial Analysis",
+   "question": "哪個模型真的強、又划算",
+   "source": "artificialanalysis.ai（Intelligence Index）",
+   "items": [
+    {
+     "id": "claude-fable-5-2",
+     "name": "Claude Fable 5.2 (Max, Default Fallback)",
+     "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
+     "rank": 1,
+     "metric": 64.563595756626,
+     "kicker": "Anthropic",
+     "note": "$8 / $40 每百萬 token · — tok/s",
+     "stats": {
+      "priceIn": 8,
+      "priceOut": 40,
+      "tps": null,
+      "costPerTask": 26.539,
+      "openWeights": 0
+     }
+    },
+    {
+     "id": "claude-fable-5-2-xhigh",
+     "name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+     "url": "https://artificialanalysis.ai/models/claude-fable-5-2-xhigh",
+     "rank": 2,
+     "metric": 62.2167392403357,
+     "kicker": "Anthropic",
+     "note": "$8 / $40 每百萬 token · — tok/s",
+     "stats": {
+      "priceIn": 8,
+      "priceOut": 40,
+      "tps": null,
+      "costPerTask": 14.829,
+      "openWeights": 0
+     }
+    },
+    {
+     "id": "claude-fable-5-2-high",
+     "name": "Claude Fable 5.2 (High, Default Fallback)",
+     "url": "https://artificialanalysis.ai/models/claude-fable-5-2-high",
+     "rank": 3,
+     "metric": 61.8218785440284,
+     "kicker": "Anthropic",
+     "note": "$8 / $40 每百萬 token · — tok/s",
+     "stats": {
+      "priceIn": 8,
+      "priceOut": 40,
+      "tps": null,
+      "costPerTask": 9.078,
+      "openWeights": 0
+     }
+    },
+    {
+     "id": "gemini-4-carbon",
+     "name": "Gemini 4 Carbon (High)",
+     "url": "https://artificialanalysis.ai/models/gemini-4-carbon",
+     "rank": 4,
+     "metric": 60.025738829526,
+     "kicker": "Google",
+     "note": "$4 / $20 每百萬 token · — tok/s",
+     "stats": {
+      "priceIn": 4,
+      "priceOut": 20,
+      "tps": null,
+      "costPerTask": 7.756,
+      "openWeights": 0
+     }
+    },
+    {
+     "id": "claude-opus-5-5",
+     "name": "Claude Opus 5.5 (Max, Default Fallback)",
+     "url": "https://artificialanalysis.ai/models/claude-opus-5-5",
+     "rank": 5,
+     "metric": 59.1060336078904,
+     "kicker": "Anthropic",
+     "note": "$4 / $20 每百萬 token · — tok/s",
+     "stats": {
+      "priceIn": 4,
+      "priceOut": 20,
+      "tps": null,
+      "costPerTask": 10.036,
+      "openWeights": 0
+     }
+    },
+    {
+     "id": "gemini-4-carbon-medium",
+     "name": "Gemini 4 Carbon (Medium)",
+     "url": "https://artificialanalysis.ai/models/gemini-4-carbon-medium",
+     "rank": 6,
+     "metric": 58.2587824022788,
+     "kicker": "Google",
+     "note": "$4 / $20 每百萬 token · — tok/s",
+     "stats": {
+      "priceIn": 4,
+      "priceOut": 20,
+      "tps": null,
+      "costPerTask": 6.586,
+      "openWeights": 0
+     }
+    },
+    {
+     "id": "claude-opus-5-5-xhigh",
+     "name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+     "url": "https://artificialanalysis.ai/models/claude-opus-5-5-xhigh",
+     "rank": 7,
+     "metric": 57.4447060170507,
+     "kicker": "Anthropic",
+     "note": "$4 / $20 每百萬 token · — tok/s",
+     "stats": {
+      "priceIn": 4,
+      "priceOut": 20,
+      "tps": null,
+      "costPerTask": 6.047,
+      "openWeights": 0
+     }
+    },
+    {
+     "id": "gpt-6-astra",
+     "name": "GPT-6 Astra (Max)",
+     "url": "https://artificialanalysis.ai/models/gpt-6-astra",
+     "rank": 8,
+     "metric": 56.8538559596797,
+     "kicker": "OpenAI",
+     "note": "$10 / $50 每百萬 token · — tok/s",
+     "stats": {
+      "priceIn": 10,
+      "priceOut": 50,
+      "tps": null,
+      "costPerTask": 6.245,
+      "openWeights": 0
+     }
+    },
+    {
+     "id": "claude-fable-5-2-medium",
+     "name": "Claude Fable 5.2 (Medium, Default Fallback)",
+     "url": "https://artificialanalysis.ai/models/claude-fable-5-2-medium",
+     "rank": 9,
+     "metric": 56.4083157101519,
+     "kicker": "Anthropic",
+     "note": "$8 / $40 每百萬 token · — tok/s",
+     "stats": {
+      "priceIn": 8,
+      "priceOut": 40,
+      "tps": null,
+      "costPerTask": 3.803,
+      "openWeights": 0
+     }
+    },
+    {
+     "id": "gpt-6-astra-xhigh",
+     "name": "GPT-6 Astra (Xhigh)",
+     "url": "https://artificialanalysis.ai/models/gpt-6-astra-xhigh",
+     "rank": 10,
+     "metric": 55.3057468569681,
+     "kicker": "OpenAI",
+     "note": "$10 / $50 每百萬 token · — tok/s",
+     "stats": {
+      "priceIn": 10,
+      "priceOut": 50,
+      "tps": null,
+      "costPerTask": 3.659,
+      "openWeights": 0
+     }
+    }
+   ],
+   "notes": [
+    "Artificial Analysis Intelligence Index v5.0 於 2026-10-27 上線：285 筆條目中僅 103 筆已評分，榜單仍在遷移，名次會劇烈變動。"
+   ],
+   "events": [
+    {
+     "kind": "文章",
+     "text": "Meta's Muse Ember is the cheapest model scoring 36 on the Intelligence Index",
+     "url": "https://artificialanalysis.ai/articles/meta-s-muse-ember-is-the-cheapest-model-scoring-36-on-the-intelligence-index"
+    },
+    {
+     "kind": "文章",
+     "text": "Introducing the Artificial Analysis Decision Index v2",
+     "url": "https://artificialanalysis.ai/articles/decision-index-v2"
+    },
+    {
+     "kind": "新模型",
+     "text": "Claude Fable 5.2 (Max, Default Fallback)（Anthropic） · II 64.6",
+     "url": "https://artificialanalysis.ai/models/claude-fable-5-2"
+    },
+    {
+     "kind": "新模型",
+     "text": "Claude Fable 5.2 (Low, Default Fallback)（Anthropic） · II 53.9",
+     "url": "https://artificialanalysis.ai/models/claude-fable-5-2-low"
+    },
+    {
+     "kind": "新模型",
+     "text": "Claude Fable 5.2 (Medium, Default Fallback)（Anthropic） · II 56.4",
+     "url": "https://artificialanalysis.ai/models/claude-fable-5-2-medium"
+    },
+    {
+     "kind": "新模型",
+     "text": "Claude Fable 5.2 (High, Default Fallback)（Anthropic） · II 61.8",
+     "url": "https://artificialanalysis.ai/models/claude-fable-5-2-high"
+    },
+    {
+     "kind": "新模型",
+     "text": "Claude Fable 5.2 (Xhigh, Default Fallback)（Anthropic） · II 62.2",
+     "url": "https://artificialanalysis.ai/models/claude-fable-5-2-xhigh"
+    },
+    {
+     "kind": "新模型",
+     "text": "Muse Ember (Xhigh)（Meta） · II 34.1",
+     "url": "https://artificialanalysis.ai/models/muse-ember-xhigh"
+    },
+    {
+     "kind": "新模型",
+     "text": "Muse Ember (Max)（Meta） · II 36.0",
+     "url": "https://artificialanalysis.ai/models/muse-ember"
+    },
+    {
+     "kind": "新模型",
+     "text": "Agnes 2.5 Pro Theta（Sapiens AI） · II 24.0",
+     "url": "https://artificialanalysis.ai/models/agnes-2-5-pro-theta"
+    },
+    {
+     "kind": "供應商",
+     "text": "Agnes AI 新增 1 個模型上架"
+    }
+   ]
+  }
+ }
+}

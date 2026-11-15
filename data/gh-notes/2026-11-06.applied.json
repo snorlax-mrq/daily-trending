@@ -1,0 +1,7 @@
+{
+ "lz4/lz4": "無損壓縮演算法與 CLI：單核壓縮速度超過 500 MB/s，解壓達每秒數 GB。可用 acceleration 參數或 LZ4_HC 在速度與壓縮率之間取捨，兩者解壓一樣快。",
+ "google/skills": "Google 官方的 Agent Skills 合集，涵蓋 Google Cloud、Gemini、BigQuery 等產品。用 npx 安裝時可挑要裝哪些 skill、裝給哪個 agent。",
+ "vercel-labs/agent-browser": "以 Rust 寫的原生 CLI，讓 AI agent 一次一個指令操作瀏覽器。snapshot 把頁面轉成帶 @e1 ref 的文字，agent 按 ref 動作後重讀確認。",
+ "ConardLi/garden-skills": "給 Claude Code、Cursor、Codex 等 agent 用的 skills 合集，涵蓋網頁設計、知識檢索與圖片生成。其中 motion-showreel 以逐格管線輸出 MP4 與原始碼。",
+ "microsoft/VibeVoice": "微軟開源的語音 AI，VibeVoice-ASR 一次處理 60 分鐘音訊，輸出帶發言者、時間戳與內容的轉錄，支援 50 種以上語言，另有串流與 CPU 版。"
+}

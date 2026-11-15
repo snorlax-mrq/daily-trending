@@ -384,7 +384,7 @@
      "rank": 5,
      "metric": 1199,
      "kicker": "TypeScript",
-     "note": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+     "note": "開源的 Grok Bot 替代品，把每個 bot 當成通訊錄聯絡人對話，各有模型、雲端電腦與連接的應用。本機優先，bot 直接跑機器上的 claude、codex CLI。",
      "stats": {
       "stars": 7705,
       "forks": 1133,
@@ -444,7 +444,7 @@
      "rank": 9,
      "metric": 247,
      "kicker": "TypeScript",
-     "note": "Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Brin",
+     "note": "CopilotKit 推出的開源 AI 同事工作區，可自架、自選模型。每個 bot 有自己的瀏覽器、檔案與工具，動作先決定再執行並留下紀錄，另有簽章安裝檔。",
      "stats": {
       "stars": 8331,
       "forks": 1058,

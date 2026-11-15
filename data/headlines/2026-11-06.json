@@ -1,0 +1,13 @@
+{
+ "by": "編輯",
+ "lead": [
+  "HuggingFace 榜今天換人坐首位，<span class=\"em\">Kimi-K3.1-Pro 從第 6 名直接升到第 1</span>，trendingScore 由 474 增為 862；昨天還是榜首的 NVIDIA Nemotron-3.5-Transcribe 退到第 7。GitHub 由 NVIDIA/auto-ontology 連兩天守住第 1，榜上顯示今日 +2,679 stars，比昨天的 +2,050 還多。Artificial Analysis 前十名原封不動，Intelligence Index 分數一欄未改。",
+  "HuggingFace 前十今天 <span class=\"em\">2 進 2 出</span>：FusionCow/Sulphur-3 與 Qwen/Qwen3.8-27B 新進，分居第 9、第 10；DeepSeek-V4.1-Flash-1017 與 LiquidAI/LFM3-1.7B 退出。往上衝的還有 Lightricks/LTX-2.5（第 8 到第 3）與 Pika-Labs/Pika-H3-Flex（第 7 到第 4）。Sulphur-3 下載只有 607 次卻累積 378 個讚，是前十裡下載量最少的一筆。",
+  "GitHub 今日 15 筆，<span class=\"em\">6 進 7 出</span>，昨天榜上的 7 個專案今天不在名單內。新進的 google/skills、ConardLi/garden-skills 與 vercel-labs/agent-browser 都屬 agent 工具，garrytan/gstack 則從第 10 跳到第 3。Artificial Analysis 前十的名次與分數全部不變，今日新增的四筆條目都還在十名外，最高是 Meta 的 Muse Wonder (High)，Intelligence Index 41.0。"
+ ],
+ "boards": {
+  "hf": "Kimi-K3.1-Pro 以 862 的 trendingScore 攻上首位，11/02 才發布，已有 11.7K 下載與 916 讚。Nemotron-3.5-Transcribe 從第 1 退到第 7，分數由 691 掉到 338.5。",
+  "gh": "NVIDIA/auto-ontology 連莊第 1，+2,679 stars 為榜上最高。今日 6 筆新進，其中 skills 類佔四個，garrytan/gstack 則從第 10 跳到第 3。",
+  "aa": "前十名與昨日完全相同，Intelligence Index 小數點都沒動，Gemini 4 Carbon (High) 的 60.03 領先 Claude Opus 5.5 的 59.11。今日新增四筆都在十名外，最高是 Muse Wonder (High) 41.0。"
+ }
+}

@@ -399,7 +399,7 @@
      "rank": 6,
      "metric": 1303,
      "kicker": "TypeScript",
-     "note": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+     "note": "開源的 Grok Bot 替代品，把每個 bot 當成通訊錄聯絡人對話，各有模型、雲端電腦與連接的應用。本機優先，bot 直接跑機器上的 claude、codex CLI。",
      "stats": {
       "stars": 9589,
       "forks": 1326,

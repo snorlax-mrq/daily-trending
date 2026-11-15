@@ -1,0 +1,5 @@
+{
+  "addyosmani/agent-skills": "把資深工程師的工作流程與品質關卡包成 agent skills，讓 AI 寫程式時每階段都照同一套規矩走。另有 9 個對應開發生命週期的 slash command。",
+  "we-promise/sure": "已停止開發的 Maybe Finance 之社群 fork，可用 Docker 自架的個人財務 App。除瀏覽器外也支援桌面版、手機 App、API 與 LLM agent。",
+  "tokio-rs/topcoat": "tokio 團隊的 Rust 全端框架，伺服器端渲染、不必另寫 API 層，元件可非同步直接查資料庫。另附 $(...) 讓互動在瀏覽器重跑，不需 wasm。"
+}

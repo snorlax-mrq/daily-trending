@@ -1,0 +1,4 @@
+{
+ "anthropics/claude-quickstarts": "Anthropic 官方 Claude API 範例集，收客服 agent、財務分析、computer use 等骨架。computer use 另附 macOS 原生版實務示範。",
+ "google-deepmind/mujoco": "Google DeepMind 的通用物理引擎，模擬多關節結構與接觸力學，供機器人與動畫研究使用。以 C API 搭配預先配置的低階結構換取效能，另附 Python 綁定。"
+}

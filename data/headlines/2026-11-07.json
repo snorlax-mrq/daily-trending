@@ -1,0 +1,13 @@
+{
+ "by": "編輯",
+ "lead": [
+  "今天最明顯的變化在 GitHub：<span class=\"em\">17 筆裡有 14 筆是新面孔</span>，昨天榜上以 agent、skills 為主的組合幾乎整批退場，換成 Rails、Rust、React、Angular、Symfony、VS Code、etcd、OpenSSL、Ruff 這類老牌框架與工具，只有 NVIDIA/auto-ontology 與 google/skills、mattpocock/skills 留著。HuggingFace 由 Kimi-K3.1-Pro 連兩天守住第 1，trendingScore 從 862 升到 1,002。Artificial Analysis 前十名與分數連兩天沒動。",
+  "HuggingFace 前十今天 <span class=\"em\">2 進 2 出</span>：ricursiveAI/Ripple-65B-Preview 直接排第 7，AtomicChat 的 DeepSeek-V4.1-Flash GGUF 版本排第 10；Pika-Labs/Pika-H3-Flex（昨第 4）與 mistralai/Mistral-Large-4-1T-A52B（昨第 6）退出。往上爬的是 ccore/Qwen3.5-4B-3D-Coder（第 5 到第 3，418）、burner22/numbat（第 8 到第 5）與 FusionCow/Sulphur-3（第 9 到第 6）；Nemotron-3.5-Transcribe 由第 7 退到第 8，分數 338.5 掉到 304.5。Ripple-65B-Preview 只有 2K 下載卻有 330 讚，下載與讚數比例是前十最懸殊的一筆。",
+  "GitHub 今日星數最高的不是榜首：zed-industries/zed 以 +306 排第 1，但第 16 的 cloudflare/security-audit-skill <span class=\"em\">今日 +2,548 stars</span>，mattpocock/skills（+2,070）與 NVIDIA/auto-ontology（+2,015）也都破兩千。Artificial Analysis 前十名次、Intelligence Index 全部與昨天相同，Gemini 4 Carbon (High) 60.0 領先 Claude Opus 5.5 的 59.1；事件區出現 Thinking Machines Inkling 2 Small 的介紹文，權重尚未釋出。"
+ ],
+ "boards": {
+  "hf": "Kimi-K3.1-Pro 連兩天坐穩第 1，trendingScore 由 862 升到 1,002，2.8T 參數、18.4K 下載。ccore/Qwen3.5-4B-3D-Coder 從第 5 升到第 3，是前十爬升最多的一筆。",
+  "gh": "榜單幾乎換了一輪，17 筆有 14 筆是新面孔，Rails、Rust、React、VS Code、etcd 等老牌專案同時進榜。今日星數最高的是第 16 名的 cloudflare/security-audit-skill，+2,548。",
+  "aa": "前十名與分數連兩天不動，Gemini 4 Carbon (High) 60.0 仍領先 Claude Opus 5.5 的 59.1。事件區出現 Thinking Machines Inkling 2 Small 的介紹文，權重尚未釋出。"
+ }
+}

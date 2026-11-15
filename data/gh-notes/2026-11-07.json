@@ -1,0 +1,16 @@
+{
+  "zed-industries/zed": "由 Atom 與 Tree-sitter 作者打造的高效能多人協作編輯器，Rust 寫成。目前只在 macOS、Linux、Windows 提供下載，網頁版仍在討論。",
+  "rails/rails": "Ruby on Rails web 框架，照 MVC 分三層：資料表靠 Active Record，畫面用 Action View，請求由 Action Dispatch 路由。",
+  "mpv-player/mpv": "命令列影音播放器，支援多種檔案格式、編碼與字幕。畫面算繪走 shader 而非 GPU 固定功能硬體，硬體解碼預設不開，低功耗 GPU 可能卡頓。",
+  "rust-lang/rust": "Rust 的主要原始碼庫，含編譯器、標準函式庫與文件。型別系統與所有權模型在編譯期擋掉記憶體與執行緒安全問題，另附 Cargo、rustfmt、Clippy。",
+  "react/react": "建構使用者介面的 JavaScript 函式庫，採宣告式寫法與元件化設計，狀態改變就自動更新畫面。同一套寫法可搭配 React Native 做 App，也能在伺服器端算繪。",
+  "angular/angular": "Angular 官方 repo，用 TypeScript 建構行動與桌面 web 應用。README 指向 angular.dev 文件，另有 SSR、延遲載入與動畫等主題。",
+  "symfony/symfony": "PHP 的 web 與命令列應用框架，也提供可獨立重用的 PHP 元件，許多熱門專案都靠它。嚴格遵守語意化版本並固定發佈 LTS 版，用 Composer 安裝。",
+  "prometheus/prometheus": "CNCF 專案，定時從各 target 抓指標、評估規則並在條件成立時告警。差別在多維度資料模型與 PromQL 查詢語言，且單一節點自主運作，不靠分散式儲存。",
+  "microsoft/vscode": "Visual Studio Code 的開源 repo（Code - OSS），微軟與社群共同開發，公開 roadmap 與每月迭代計畫，以 MIT 釋出。市面版本再加微軟客製化。",
+  "nushell/nushell": "Nushell 是一套新型 shell，把指令輸出當成結構化表格處理。專案自稱已達最低可用品質，不少人拿來當日常主力，但部分指令仍可能不穩。",
+  "etcd-io/etcd": "Go 寫的分散式鍵值儲存，用 Raft 維護高可用複製日誌，常與 Kubernetes 搭配。README 標榜 gRPC API、自動 TLS，實測每秒 1 萬次寫入。",
+  "openssl/openssl": "OpenSSL 工具包，實作 TLS 1.3、DTLS 1.3 與 QUIC v1，底層是可獨立使用的通用密碼學函式庫，另含 FIPS 驗證模組。專案只發原始碼，不給官方二進位檔。",
+  "cloudflare/security-audit-skill": "把 coding agent 變成安全稽核員的 skill，分六階段跑偵察、覆蓋率導向獵漏、候選驗證與獨立複核。它是 Cloudflare 漏洞發掘系統的起點版本，重跑會累加紀錄。",
+  "astral-sh/ruff": "Rust 寫的 Python linter 與格式化工具，比 Flake8、Black 快 10 到 100 倍，內建 900 條以上規則，輸出與 Black 對齊。"
+}

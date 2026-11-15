@@ -1,0 +1,13 @@
+{
+ "by": "編輯",
+ "lead": [
+  "今天三榜最明顯的變化在 GitHub：榜單從 15 筆縮到 9 筆，榜首換成 sherlock-project/sherlock，昨天第 1 的 vercel-labs/agent-browser 退到第 5。HuggingFace 前十僅換一個名額，speridlabs/idol 以 791 分連兩天第 1。Artificial Analysis 前十名次與分數跟昨天完全相同。增速榜由 morluto/rea 以每日 3,459.5 顆星領先。",
+  "HuggingFace 前十 <span class=\"em\">1 進 1 出</span>：NousResearch/Arete-27B 以 277 分新進第 10，11/06 才發布、讚數 285；退場的是 burner22/numbat，昨天第 7 今天已不在榜上。名次往上的是 xtools-at 的 DeepSeek-V4-Pro uncensored 版（第 4 到第 2，403 升到 673）與 Qwen/Qwen3.8-27B（第 9 到第 7）。idol 分數由 745 升到 791；Kimi-K3.1-Pro 退到第 3，分數反而由 528.5 升到 561。",
+  "GitHub 今日星數最高的是榜首 sherlock-project/sherlock，<span class=\"em\">+2,373 stars</span>，第 3 的 milind-soni/OpenMausBot +1,439、第 6 的 meta/astryx +875、第 5 的 vercel-labs/agent-browser +815 也都破 800，榜尾的 anthropics/claude-quickstarts 與 google-deepmind/mujoco 各只有 +32 與 +41。Artificial Analysis 前十名次、Intelligence Index 全部與昨天相同，Gemini 4 Carbon (High) 60.03 領先 Claude Opus 5.5 的 59.11，今日沒有新增事件。"
+ ],
+ "boards": {
+  "hf": "speridlabs/idol 以 791 分連兩天坐首位，下載 22.9K。xtools-at 的 DeepSeek-V4-Pro uncensored 版由第 4 升到第 2（403 到 673）；Arete-27B 新進第 10。",
+  "gh": "榜單從 15 筆縮到 9 筆，sherlock-project/sherlock 以 +2,373 stars 登上首位，agent-browser 退到第 5。新面孔只有 claude-quickstarts 與 mujoco。",
+  "aa": "前十名次與 Intelligence Index 跟昨天完全一致，Gemini 4 Carbon (High) 60.03 領先 Claude Opus 5.5 的 59.11。今日事件區沒有新增條目。"
+ }
+}

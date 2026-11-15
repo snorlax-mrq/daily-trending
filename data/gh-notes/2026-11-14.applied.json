@@ -1,0 +1,10 @@
+{
+ "alibaba/open-code-review": "阿里巴巴開源的 AI 程式碼審查 CLI，讀 Git diff 後交給能呼叫工具的 agent 逐行評論。官方基準稱同模型下精確率勝過通用 agent，token 只約九分之一。",
+ "backnotprop/plannotator": "本地瀏覽器上的審閱介面，把 agent 的計畫、HTML 與 diff 標註後回送。靠外掛與 hook 接入 Claude Code、Codex，並支援 Git 與 PR 審查。",
+ "louislam/uptime-kuma": "自架的服務監控工具，可檢查 HTTP、TCP、Ping、DNS 與 Docker 容器。20 秒間隔、90 多種通知、多個狀態頁，Docker 或 PM2 安裝。",
+ "block/buzz": "可自架的協作空間，讓人與 agent 待在同一房間。底層是 Nostr relay，訊息、審核與 git 事件都是同一份事件日誌裡的簽章事件，agent 有自己的金鑰。",
+ "tradermonty/claude-trading-skills": "給時間有限的個人投資者用的 Claude Skills 工具包，含市場分析、技術圖表、經濟行事曆與選股。重點在建立檢視與風控紀律，不做訊號服務。",
+ "tailscale/tailcat": "把 Tailscale 開源元件做成 netcat，只走資料平面、不經控制平面。兩端靠 DERP 打通後以 WireGuard 加密直連，免帳號也免 root。",
+ "Likely7/Veyra-NRVideo": "Windows 上的即時 GPU 影像增強播放器，整合超解析、降噪、HDR 與補幀，可吃本地影片、擷取卡與串流。以 C++ 與 DirectX 12 寫成。",
+ "ChromeDevTools/chrome-devtools-mcp": "讓編碼 agent 透過 MCP 或 CLI 操作並檢視真實的 Chrome，可錄效能軌跡、分析網路請求與主控台訊息。底層用 puppeteer 自動等待動作。"
+}

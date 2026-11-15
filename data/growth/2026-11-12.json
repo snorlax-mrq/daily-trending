@@ -1,0 +1,454 @@
+{
+ "date": "2026-11-12",
+ "at": "2026-11-12T00:00:56.778Z",
+ "measuredAt": "2026-11-12T00:00:56.743Z",
+ "window": {
+  "from": "2026-11-05",
+  "to": "2026-11-12",
+  "days": 7
+ },
+ "spanDays": 7,
+ "measured": [
+  {
+   "id": "morluto/rea",
+   "stars": 452684,
+   "forks": 111290,
+   "delta": 21872,
+   "perDay": 3126.8,
+   "span": 7,
+   "n": 8,
+   "trending": false,
+   "created": "2026-04-14T00:51:32Z",
+   "ageDays": 212,
+   "note": "實測 7 日 · 8 次（起 2026/11/05）"
+  },
+  {
+   "id": "meta/astryx",
+   "stars": 24922,
+   "forks": 1948,
+   "delta": 10435,
+   "perDay": 2608.7,
+   "span": 4,
+   "n": 5,
+   "trending": true,
+   "created": "2026-01-09T16:20:32Z",
+   "ageDays": 307,
+   "note": "實測 4 日 · 5 次（起 2026/11/08）"
+  },
+  {
+   "id": "storytold/craft-anything",
+   "stars": 28358,
+   "forks": 5749,
+   "delta": 16708,
+   "perDay": 2388.5,
+   "span": 7,
+   "n": 8,
+   "trending": false,
+   "created": "2026-10-31T14:50:00Z",
+   "ageDays": 12,
+   "note": "實測 7 日 · 8 次（起 2026/11/05）"
+  },
+  {
+   "id": "sherlock-project/sherlock",
+   "stars": 110059,
+   "forks": 12744,
+   "delta": 14424,
+   "perDay": 2062,
+   "span": 7,
+   "n": 8,
+   "trending": false,
+   "created": "2018-12-24T14:30:48Z",
+   "ageDays": 2880,
+   "note": "實測 7 日 · 8 次（起 2026/11/05）"
+  },
+  {
+   "id": "NotRexed/Hookshot",
+   "stars": 7760,
+   "forks": 696,
+   "delta": 5966,
+   "perDay": 1491.5,
+   "span": 4,
+   "n": 5,
+   "trending": false,
+   "created": "2026-11-05T12:18:58Z",
+   "ageDays": 7,
+   "note": "實測 4 日 · 5 次（起 2026/11/08）"
+  },
+  {
+   "id": "pingdotgg/t3code",
+   "stars": 56997,
+   "forks": 10517,
+   "delta": 10429,
+   "perDay": 1490.9,
+   "span": 7,
+   "n": 8,
+   "trending": false,
+   "created": "2026-02-08T23:46:22Z",
+   "ageDays": 277,
+   "note": "實測 7 日 · 8 次（起 2026/11/05）"
+  },
+  {
+   "id": "milind-soni/OpenMausBot",
+   "stars": 21219,
+   "forks": 2962,
+   "delta": 9209,
+   "perDay": 1316.5,
+   "span": 7,
+   "n": 8,
+   "trending": false,
+   "created": "2026-08-11T18:58:55Z",
+   "ageDays": 93,
+   "note": "實測 7 日 · 8 次（起 2026/11/05）"
+  },
+  {
+   "id": "cloudflare/security-audit-skill",
+   "stars": 70350,
+   "forks": 4666,
+   "delta": 6411,
+   "perDay": 1282.3,
+   "span": 5,
+   "n": 6,
+   "trending": false,
+   "created": "2026-06-18T14:08:44Z",
+   "ageDays": 147,
+   "note": "實測 5 日 · 6 次（起 2026/11/07）"
+  },
+  {
+   "id": "mattpocock/skills",
+   "stars": 322008,
+   "forks": 27000,
+   "delta": 8727,
+   "perDay": 1247.6,
+   "span": 7,
+   "n": 8,
+   "trending": false,
+   "created": "2026-02-03T11:15:53Z",
+   "ageDays": 282,
+   "note": "實測 7 日 · 8 次（起 2026/11/05）"
+  },
+  {
+   "id": "zortos293/Eglantine",
+   "stars": 8527,
+   "forks": 1369,
+   "delta": 7755,
+   "perDay": 1108.6,
+   "span": 7,
+   "n": 8,
+   "trending": false,
+   "created": "2026-10-31T14:17:26Z",
+   "ageDays": 12,
+   "note": "實測 7 日 · 8 次（起 2026/11/05）"
+  },
+  {
+   "id": "zortos293/Lichii",
+   "stars": 8527,
+   "forks": 1369,
+   "delta": 7755,
+   "perDay": 1108.6,
+   "span": 7,
+   "n": 8,
+   "trending": false,
+   "created": "2026-10-31T14:17:26Z",
+   "ageDays": 12,
+   "note": "實測 7 日 · 8 次（起 2026/11/05）"
+  },
+  {
+   "id": "Minireel/HGhub",
+   "stars": 8285,
+   "forks": 3918,
+   "delta": 7654,
+   "perDay": 1094.2,
+   "span": 7,
+   "n": 8,
+   "trending": false,
+   "created": "2026-11-03T14:04:27Z",
+   "ageDays": 9,
+   "note": "實測 7 日 · 8 次（起 2026/11/05）"
+  }
+ ],
+ "recent": [
+  {
+   "id": "huamidev/GestaltX",
+   "stars": 6196,
+   "forks": 2407,
+   "delta": 4684,
+   "perDay": 2342.2,
+   "span": 2,
+   "n": 3,
+   "trending": false,
+   "created": "2026-11-09T05:15:48Z",
+   "ageDays": 3,
+   "note": "實測 2 日 · 3 次（起 2026/11/10）"
+  },
+  {
+   "id": "we-promise/sure",
+   "stars": 12936,
+   "forks": 957,
+   "delta": 1029,
+   "perDay": 1029,
+   "span": 1,
+   "n": 2,
+   "trending": true,
+   "created": "2025-07-23T04:13:55Z",
+   "ageDays": 477,
+   "note": "實測 1 日 · 2 次（起 2026/11/11）"
+  },
+  {
+   "id": "homeassistant-ai/ha-mcp",
+   "stars": 7347,
+   "forks": 454,
+   "delta": 1402,
+   "perDay": 701.1,
+   "span": 2,
+   "n": 3,
+   "trending": true,
+   "created": "2025-09-14T13:23:45Z",
+   "ageDays": 424,
+   "note": "實測 2 日 · 3 次（起 2026/11/10）"
+  },
+  {
+   "id": "Kianuni/Erosion-CN",
+   "stars": 1528,
+   "forks": 348,
+   "delta": 511,
+   "perDay": 511.1,
+   "span": 1,
+   "n": 2,
+   "trending": false,
+   "created": "2026-11-10T02:37:31Z",
+   "ageDays": 2,
+   "note": "實測 1 日 · 2 次（起 2026/11/11）"
+  },
+  {
+   "id": "jhaizhou-ops/S2Arm",
+   "stars": 2585,
+   "forks": 479,
+   "delta": 842,
+   "perDay": 421,
+   "span": 2,
+   "n": 3,
+   "trending": false,
+   "created": "2026-11-08T05:49:46Z",
+   "ageDays": 4,
+   "note": "實測 2 日 · 3 次（起 2026/11/10）"
+  },
+  {
+   "id": "Danuse84/Exodus-Fake-Balance",
+   "stars": 932,
+   "forks": 52,
+   "delta": 386,
+   "perDay": 386.2,
+   "span": 1,
+   "n": 2,
+   "trending": false,
+   "created": "2026-11-05T04:48:43Z",
+   "ageDays": 7,
+   "note": "實測 1 日 · 2 次（起 2026/11/11）"
+  },
+  {
+   "id": "Goblinmine/homelab-diagram",
+   "stars": 869,
+   "forks": 75,
+   "delta": 327,
+   "perDay": 327.1,
+   "span": 1,
+   "n": 2,
+   "trending": false,
+   "created": "2026-11-07T12:45:46Z",
+   "ageDays": 5,
+   "note": "實測 1 日 · 2 次（起 2026/11/11）"
+  },
+  {
+   "id": "tokio-rs/topcoat",
+   "stars": 7105,
+   "forks": 317,
+   "delta": 313,
+   "perDay": 313,
+   "span": 1,
+   "n": 2,
+   "trending": false,
+   "created": "2026-04-03T14:27:27Z",
+   "ageDays": 223,
+   "note": "實測 1 日 · 2 次（起 2026/11/11）"
+  },
+  {
+   "id": "garrytan/gbrain",
+   "stars": 32698,
+   "forks": 4873,
+   "delta": 576,
+   "perDay": 288,
+   "span": 2,
+   "n": 3,
+   "trending": false,
+   "created": "2026-04-05T14:40:56Z",
+   "ageDays": 221,
+   "note": "實測 2 日 · 3 次（起 2026/11/10）"
+  },
+  {
+   "id": "HolyArrs/HolyArrs",
+   "stars": 822,
+   "forks": 40,
+   "delta": 253,
+   "perDay": 253.1,
+   "span": 1,
+   "n": 2,
+   "trending": false,
+   "created": "2026-11-09T23:53:25Z",
+   "ageDays": 3,
+   "note": "實測 1 日 · 2 次（起 2026/11/11）"
+  },
+  {
+   "id": "kolbicz/WQFiles",
+   "stars": 635,
+   "forks": 50,
+   "delta": 137,
+   "perDay": 137,
+   "span": 1,
+   "n": 2,
+   "trending": false,
+   "created": "2026-11-09T13:43:40Z",
+   "ageDays": 3,
+   "note": "實測 1 日 · 2 次（起 2026/11/11）"
+  },
+  {
+   "id": "FJNB5/fujiang-pojia",
+   "stars": 632,
+   "forks": 315,
+   "delta": 124,
+   "perDay": 124,
+   "span": 1,
+   "n": 2,
+   "trending": false,
+   "created": "2026-11-09T05:55:55Z",
+   "ageDays": 3,
+   "note": "實測 1 日 · 2 次（起 2026/11/11）"
+  }
+ ],
+ "nascent": [
+  {
+   "id": "HybridRobotics/supermimic",
+   "stars": 1023,
+   "forks": 67,
+   "delta": null,
+   "perDay": 511.5,
+   "span": 0,
+   "n": 1,
+   "trending": false,
+   "created": "2026-11-10T10:46:56Z",
+   "ageDays": 2,
+   "note": "建立 2 天，尚無歷史可差分，以總星數÷年齡估"
+  }
+ ],
+ "alerts": [
+  {
+   "id": "morluto/rea",
+   "kind": "measured",
+   "perDay": 3126.8,
+   "delta": 21872,
+   "stars": 452684,
+   "span": 7
+  },
+  {
+   "id": "storytold/craft-anything",
+   "kind": "measured",
+   "perDay": 2388.5,
+   "delta": 16708,
+   "stars": 28358,
+   "span": 7
+  },
+  {
+   "id": "sherlock-project/sherlock",
+   "kind": "measured",
+   "perDay": 2062,
+   "delta": 14424,
+   "stars": 110059,
+   "span": 7
+  },
+  {
+   "id": "NotRexed/Hookshot",
+   "kind": "measured",
+   "perDay": 1491.5,
+   "delta": 5966,
+   "stars": 7760,
+   "span": 4
+  },
+  {
+   "id": "pingdotgg/t3code",
+   "kind": "measured",
+   "perDay": 1490.9,
+   "delta": 10429,
+   "stars": 56997,
+   "span": 7
+  },
+  {
+   "id": "milind-soni/OpenMausBot",
+   "kind": "measured",
+   "perDay": 1316.5,
+   "delta": 9209,
+   "stars": 21219,
+   "span": 7
+  },
+  {
+   "id": "cloudflare/security-audit-skill",
+   "kind": "measured",
+   "perDay": 1282.3,
+   "delta": 6411,
+   "stars": 70350,
+   "span": 5
+  },
+  {
+   "id": "mattpocock/skills",
+   "kind": "measured",
+   "perDay": 1247.6,
+   "delta": 8727,
+   "stars": 322008,
+   "span": 7
+  },
+  {
+   "id": "zortos293/Eglantine",
+   "kind": "measured",
+   "perDay": 1108.6,
+   "delta": 7755,
+   "stars": 8527,
+   "span": 7
+  },
+  {
+   "id": "huamidev/GestaltX",
+   "kind": "recent",
+   "perDay": 2342.2,
+   "delta": 4684,
+   "stars": 6196,
+   "span": 2
+  },
+  {
+   "id": "Kianuni/Erosion-CN",
+   "kind": "recent",
+   "perDay": 511.1,
+   "delta": 511,
+   "stars": 1528,
+   "span": 1
+  },
+  {
+   "id": "jhaizhou-ops/S2Arm",
+   "kind": "recent",
+   "perDay": 421,
+   "delta": 842,
+   "stars": 2585,
+   "span": 2
+  },
+  {
+   "id": "HybridRobotics/supermimic",
+   "kind": "nascent",
+   "perDay": 511.5,
+   "delta": null,
+   "stars": 1023,
+   "span": 0
+  }
+ ],
+ "notes": [
+  "本站自己量：對 watchlist 內每個專案每天抓一次總星數，以「實際經過時間」的存量差算增量，不採用 GitHub Trending 顯示的 stars today。",
+  "今日追蹤 938 個；501 個有 2 日以上實測（穩定增速）、14 個只有 1 次跨夜樣本、1 個尚無歷史（以總星數 ÷ 建立天數估）。三個分區的數字不能互相比大小。",
+  "Trending 每天只收 11–17 席，且名次與 stars today 無關（實測 Spearman −0.07 ~ −0.68）；「不在 trending」不代表沒在長。"
+ ],
+ "watching": 938
+}

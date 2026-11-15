@@ -1,0 +1,10 @@
+{
+  "nvm-sh/nvm": "Node.js 版本管理器，用 POSIX 相容的 shell 腳本寫成，一行指令就能安裝與切換多個 node 版本，每人各自安裝、每個 shell 各自啟用。",
+  "pookjw/HermesEnabler": "讓任何 Apple Watch 都能啟用 Hermès 錶面的小工具，以 IPA 側載安裝，README 明講只支援 watchOS 27.0 至 27.3 beta 1。",
+  "QwenLM/qwen-code": "開源的 AI coding agent，終端機之外也支援編輯器、桌面、瀏覽器與聊天介面。內建 Auto-Memory、SubAgents 與 MCP，可接多家模型 API。",
+  "ashhart/TensorFold": "以 Zig 寫成的 LLM 推論引擎，在 Apple Silicon 與 NVIDIA GPU 上直接跑 Metal 或 CUDA kernel，不必裝 Python 或 MLX。",
+  "nodejs/node": "Node.js 的官方源碼庫，跨平台開源的 JavaScript 執行環境本體。版本節奏：10 月開新分支跑 Alpha，隔年 4 月轉 Current，半年後進 LTS。",
+  "CopilotKit/OpenBot": "CopilotKit 推出的開源 AI 同事工作區，可自架、自選模型。每個 bot 有自己的瀏覽器、檔案與工具，動作先決定再執行並留下紀錄，另有簽章安裝檔。",
+  "Alishahryar1/free-claude-code": "把 Claude Code、Codex、Cline 等 12 種 harness 接到 61 家供應商的開源專案，每月可用 1.3B 以上免費 token，保留原生串流與工具呼叫。",
+  "ggml-org/llama.cpp": "用 C/C++ 實作的 LLM 推論引擎，目標是以最少設定在各種硬體上跑到頂尖效能。無外部依賴，Apple Silicon 原生支援，可量化到 1.5 bit。"
+}
