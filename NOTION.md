@@ -122,6 +122,9 @@ Notion 的 view 可以免費拆出「HF 榜」「GitHub 榜」「AA 榜」三個
 3. **實體只在變動時 PATCH**：本地存 `data/notion_entity_state.json`（id → hash），
    比對穩定欄位；未變則跳過。每日值（熱度／下載／stars）不參與 hash。
 4. **觀測列 upsert**：同 `(日期, 榜單, 項目)` 已存在就 PATCH，避免同日重跑產生重複。
+   內容以 hash 記在快取（`data/notion_obs.json`：key → `{page, hash}`），**沒變就跳過 PATCH**
+   ——否則每日全量跑會把整表重寫一遍（2026-11-29 時 1,194 列 ≈ 7 分鐘，而且每天 +36 列），
+   這正是每日 cron 撞 10 分鐘 worker 上限、依序丟失 relay／AA 新列／build deploy 的根因。
 5. **節流**：3 req/s（每次寫入間隔 0.35s），429 依 `Retry-After` 退避。
 
 每日請求量估算：觀測 45 + 新實體 9 + 實體更新 45 + 日報 3 ≈ **102 req/日 ≈ 40 秒**。

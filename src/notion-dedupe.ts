@@ -9,7 +9,11 @@ import { ROOT } from "./lib.ts";
 const API = "https://api.notion.com/v1";
 const IDS = JSON.parse(await Bun.file(join(ROOT, "data", "notion_items_db.json")).text()) as { obs: string };
 const OBS_FILE = join(ROOT, "data", "notion_obs.json");
-const obsMap: Record<string, string> = existsSync(OBS_FILE) ? JSON.parse(await Bun.file(OBS_FILE).text()) : {};
+// obsMap 值可能是舊格式（page id 字串）或新格式（{ page, hash }），兩者都接受
+const obsMap: Record<string, string | { page: string; hash: string }> = existsSync(OBS_FILE)
+  ? JSON.parse(await Bun.file(OBS_FILE).text())
+  : {};
+const pageOf = (v: string | { page: string; hash: string }) => (typeof v === "string" ? v : v.page);
 const dry = process.argv.includes("--dry");
 
 const token = process.env.NOTION_API_KEY ?? "";
@@ -45,7 +49,7 @@ do {
   cursor = q.has_more ? q.next_cursor : undefined;
 } while (cursor);
 
-const keep = new Set(Object.values(obsMap));
+const keep = new Set(Object.values(obsMap).map(pageOf));
 const groups = new Map<string, any[]>();
 for (const r of rows) {
   const p = r.properties;

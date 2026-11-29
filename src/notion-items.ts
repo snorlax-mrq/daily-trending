@@ -217,7 +217,14 @@ function buildObservations(board: "hf" | "gh" | "aa"): Obs[] {
 type Cache = { [board: string]: Record<string, { page: string; hash: string }> };
 const cache: Cache = existsSync(CACHE_FILE) ? JSON.parse(await Bun.file(CACHE_FILE).text()) : { hf: {}, gh: {}, aa: {} };
 for (const k of ["hf", "gh", "aa"]) cache[k] ??= {};
-const obsMap: Record<string, string> = existsSync(OBS_FILE) ? JSON.parse(await Bun.file(OBS_FILE).text()) : {};
+
+// 觀測快取：key → { page, hash }。hash＝觀測屬性的 JSON（不含 relation）。
+// 內容沒變就不 PATCH——每日全量跑才不會把整表（會持續長大）重寫一遍。
+// 舊格式（值＝page id 字串）自動遷移：hash 留空 → 下次全量跑會 PATCH 一次後帶上 hash。
+type ObsEntry = { page: string; hash: string };
+const asObsEntry = (v: string | ObsEntry): ObsEntry => (typeof v === "string" ? { page: v, hash: "" } : v);
+const rawObs: Record<string, string | ObsEntry> = existsSync(OBS_FILE) ? JSON.parse(await Bun.file(OBS_FILE).text()) : {};
+const obsMap: Record<string, ObsEntry> = Object.fromEntries(Object.entries(rawObs).map(([k, v]) => [k, asObsEntry(v)]));
 
 async function saveCache() {
   if (dry) return;
@@ -250,18 +257,25 @@ async function ensureEntity(board: "hf" | "gh" | "aa", e: Entity): Promise<strin
   return page.id as string;
 }
 
-const stats = { created: 0, updated: 0, unchanged: 0, obsCreated: 0, obsUpdated: 0 };
+const stats = { created: 0, updated: 0, unchanged: 0, obsCreated: 0, obsUpdated: 0, obsUnchanged: 0 };
 
 async function upsertObservation(o: Obs, entityPage: string) {
   const props = { ...o.props, [o.board === "hf" ? "HF 模型" : o.board === "gh" ? "GitHub 專案" : "AA 模型"]: rel(entityPage) };
+  const hash = JSON.stringify(o.props); // relation 指的實體頁對同一 id 是穩定的，不進 hash
   const existing = obsMap[o.key];
   if (dry) {
     console.log(`  [dry] ${existing ? "PATCH" : "POST"} ${o.key}`);
     return;
   }
   if (existing) {
-    await api("PATCH", `/pages/${existing}`, { properties: props });
+    if (existing.hash === hash) {
+      stats.obsUnchanged++;
+      return; // 內容沒變，跳過寫入
+    }
+    await api("PATCH", `/pages/${existing.page}`, { properties: props });
+    obsMap[o.key] = { page: existing.page, hash };
     stats.obsUpdated++;
+    await saveCache();
     return;
   }
   // 沒有快取：先用「標題」查一次，避免中斷／併發造成重複列
@@ -272,13 +286,13 @@ async function upsertObservation(o: Obs, entityPage: string) {
   const hit = (found.results ?? [])[0];
   if (hit) {
     await api("PATCH", `/pages/${hit.id}`, { properties: props });
-    obsMap[o.key] = hit.id;
+    obsMap[o.key] = { page: hit.id, hash };
     stats.obsUpdated++;
     await saveCache();
     return;
   }
   const page = await api("POST", "/pages", { parent: { database_id: DB.obs }, properties: props });
-  obsMap[o.key] = page.id;
+  obsMap[o.key] = { page: page.id, hash };
   stats.obsCreated++;
   await saveCache();
 }
@@ -328,7 +342,7 @@ async function sweepStaleObservations(): Promise<number> {
   for (const board of ["hf", "gh", "aa"] as const)
     for (const [id, v] of Object.entries(cache[board]!)) pageToId.set((v as { page: string }).page, id);
   // obsMap 的 page → key 反查：封存後要把 key 清掉，免得之後 PATCH 到封存頁
-  const pageToKey = new Map(Object.entries(obsMap).map(([k, v]) => [v, k]));
+  const pageToKey = new Map(Object.entries(obsMap).map(([k, v]) => [v.page, k]));
 
   // 期望值：每個（日期×榜）應有的項目 id 集合
   const wantIds = new Map<string, Set<string>>();
@@ -377,4 +391,4 @@ console.log(`\n🧹 掃尾：封存 ${swept} 列過時觀測${dry ? "（dry，�
 
 await saveCache();
 if (dry) console.log("\n（dry run，未寫入 Notion）");
-else console.log(`\n✅ 實體 新增 ${stats.created}／更新 ${stats.updated}／未變 ${stats.unchanged}；觀測 新增 ${stats.obsCreated}／更新 ${stats.obsUpdated}`);
+else console.log(`\n✅ 實體 新增 ${stats.created}／更新 ${stats.updated}／未變 ${stats.unchanged}；觀測 新增 ${stats.obsCreated}／更新 ${stats.obsUpdated}／內容未變跳過 ${stats.obsUnchanged}`);
