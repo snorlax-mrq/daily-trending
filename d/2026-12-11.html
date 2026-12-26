@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日榜單 2026.12.11 · HuggingFace／GitHub／Artificial Analysis</title>
+<meta name="description" content="2026 年 12 月 11 日 · 星期五。三個來源的每日快照：HuggingFace 模型熱度、GitHub 專案熱度、Artificial Analysis 模型評測。">
+<meta property="og:title" content="每日榜單 2026.12.11 · HuggingFace／GitHub／Artificial Analysis">
+<meta property="og:description" content="2026 年 12 月 11 日 · 星期五。三個來源的每日快照：HuggingFace 模型熱度、GitHub 專案熱度、Artificial Analysis 模型評測。">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<script>(function(){try{var t=localStorage.getItem('dt-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}})()</script>
+<script>(function(){try{var v=localStorage.getItem('dt-size');if(v==='lg'||v==='xl'){document.documentElement.dataset.size=v}}catch(e){}})()</script>
+</head>
+<body>
+<div class="wrap">
+<header class="masthead wrap">
+  <div class="mast-top">
+    <div class="mast-left">
+      <a href="../index.html" class="mast-title">每日榜單</a>
+      <p class="mast-tag"><span>DAILY TRENDING</span><span class="sep">／</span><span>三個來源的每日快照</span></p>
+    </div>
+    <div class="mast-right">
+      <p class="mast-date"><span class="num">12.11</span><small class="num">2026</small></p>
+      <p class="mast-meta">第 51 期 · 星期五</p>
+    </div>
+  </div>
+  <div class="mast-rule"></div>
+  <nav class="rail">
+    <span class="issue">台北時間 · 每日自動記錄</span>
+    <span class="rail-sep">／</span>
+    <a href="../archive.html">存檔</a>
+    <span class="rail-spacer"></span>
+    <a href="../index.html">← 最新一期</a>
+    <span class="rail-tools">
+      <button class="size-btn" type="button" aria-label="切換字級（標準／大／特大）">字級 <b>標準</b></button>
+      <button class="theme-btn" type="button" aria-label="切換深淺色">深／淺</button>
+    </span>
+  </nav>
+</header>
+<div class="status wrap"><span><span class="dot">●</span>HuggingFace <b>10</b> 筆</span><span><span class="dot">●</span>GitHub <b>12</b> 筆</span><span><span class="dot">●</span>Artificial Analysis <b>10</b> 筆</span><span class="when">抓取 08:00 台北時間</span></div>
+<div class="tally wrap"><span class="micro">今日合計 32 筆</span><span class="t up">上漲 <b>5</b></span><span class="tdot">·</span><span class="t down">下跌 <b>4</b></span><span class="tdot">·</span><span class="t">平盤 <b>16</b></span><span class="tdot">·</span><span class="t">新進 <b>7</b></span></div>
+<section class="lead wrap">
+  <div class="lead-kicker"><span class="tag">導讀</span><span class="attr">編輯</span></div>
+  <div class="lead-body"><p>三個榜單今天換血的力度差很多。HuggingFace 榜首 Qwen4-35B-A3B 的熱度分數從 6,212 升到 <span class="em">6,428</span>，前十名有五席是同一顆模型的不同封裝；GitHub 榜首換成 LangBot，但它今日只加 832 顆星，反而比第二名的 1,741 顆少一半以上；Artificial Analysis 的前十名與分數則完全沒有動。</p><p>HuggingFace 這頭是 Qwen4 生態的內部競爭，原始權重、unsloth 與 AtomicChat 的 GGUF、ISTA-DASLab 的量化版、加上第 9 名的 FP8，共占五席。新進兩席是圖像編輯的 Ideogram-4.6-dev（下載 1.5K、讚 629）與 Nanbeige4.3-3B（下載 2.8K、讚 626）；被擠出的是 MiniCPM5-15B-A2.5B 與 medgemma-2-26B-A4B-it。Amazon 的 Ergo 從第 6 掉到第 8，cohere-transcribe-2.0 順勢升上第 6。</p><p>GitHub 換掉一半名單，Salesforce 的 sf-skills、Nous Research 的 hermes-agent、Zed 的 gpui、worldmonitor 與 MiniMax Code 都是新面孔。昨天第 4 的 hindsight 今日 +2,235 顆星，名次卻退到第 6，再次說明榜單順序不等於今日星數。Artificial Analysis 前十名不變，只有輸出速度微幅上修，Gemini 4 Neon 由 99 升到 <span class="em">105 tok/s</span>。</p></div>
+</section>
+<section class="board" id="hf"><header class="board-head">
+  <span class="b-numeral">01</span>
+  <h2 class="b-name">HuggingFace</h2>
+  <p class="b-question">哪個開源模型正在紅</p>
+  <div class="b-meta"><span>10 筆</span><a href="../board/hf.html">時序 →</a></div>
+</header>
+<table class="quotes quotes-hf">
+  <colgroup><col class="col-rank"><col class="col-name"><col class="col-params"><col class="col-value"><col class="col-delta"><col class="col-spark"><col class="col-note"></colgroup>
+  <thead><tr><th>名次</th><th>名稱</th><th class="r">參數</th><th class="r">熱度</th><th class="r">漲跌</th><th class="th-spark">近 9 日名次</th><th>備註</th></tr></thead>
+  <tbody>
+<tr>
+  <td class="c-rank">01</td>
+  <td class="c-name"><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener noreferrer">Qwen/Qwen4-35B-A3B</a><span class="c-kind">多模態理解</span></td>
+  <td class="c-params" title="Qwen/Qwen4-35B-A3B｜總 56.8B（safetensors）／啟用 3B · BF16 56.8B · Apache-2.0">56.8B</td>
+  <td class="c-value r">6,428</td>
+  <td class="c-delta r flat">＝</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M50.0 1.5 L62.5 1.5 L75.0 1.5 L87.5 1.5 L100.0 1.5" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="50.0" cy="1.5" r="1.6"/><circle class="dot now" cx="100.0" cy="1.5" r="1.6"/>
+</svg><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="top">1</i><i class="top">1</i><i class="top">1</i><i class="top">1</i><i class="top">1</i></span></td>
+  <td class="c-note"><span class="clamp2" title="下載 214.6K · 讚 8K · 12/03 發布">下載 214.6K · 讚 8K · 12/03 發布</span></td>
+</tr>
+<tr>
+  <td class="c-rank">02</td>
+  <td class="c-name"><a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" target="_blank" rel="noopener noreferrer">unsloth/Qwen4-35B-A3B-GGUF</a><span class="c-kind">多模態理解</span></td>
+  <td class="c-params" title="unsloth/Qwen4-35B-A3B-GGUF｜gguf · Apache-2.0 · 基底 Qwen/Qwen4-35B-A3B">—</td>
+  <td class="c-value r">2,524</td>
+  <td class="c-delta r flat">＝</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M50.0 9.2 L62.5 4.1 L75.0 4.1 L87.5 4.1 L100.0 4.1" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="50.0" cy="9.2" r="1.6"/><circle class="dot now" cx="100.0" cy="4.1" r="1.6"/>
+</svg><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">4</i><i class="top">2</i><i class="top">2</i><i class="top">2</i><i class="top">2</i></span></td>
+  <td class="c-note"><span class="clamp2" title="下載 22.1M · 讚 3.2K · 12/03 發布">下載 22.1M · 讚 3.2K · 12/03 發布</span></td>
+</tr>
+<tr>
+  <td class="c-rank">03</td>
+  <td class="c-name"><a href="https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF" target="_blank" rel="noopener noreferrer">AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</a><span class="c-kind">多模態理解</span></td>
+  <td class="c-params" title="AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF｜gguf · Apache-2.0 · 基底 Qwen/Qwen4-35B-A3B">—</td>
+  <td class="c-value r">1,098</td>
+  <td class="c-delta r flat">＝</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M62.5 11.7 L75.0 9.2 L87.5 6.6 L100.0 6.6" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="62.5" cy="11.7" r="1.6"/><circle class="dot now" cx="100.0" cy="6.6" r="1.6"/>
+</svg><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">5</i><i class="">4</i><i class="top">3</i><i class="top">3</i></span></td>
+  <td class="c-note"><span class="clamp2" title="下載 6.1M · 讚 2.5K · 12/04 發布">下載 6.1M · 讚 2.5K · 12/04 發布</span></td>
+</tr>
+<tr>
+  <td class="c-rank">04</td>
+  <td class="c-name"><a href="https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF" target="_blank" rel="noopener noreferrer">ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</a><span class="c-kind">多模態理解</span></td>
+  <td class="c-params" title="ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF｜gguf · Apache-2.0 · 基底 Qwen/Qwen4-35B-A3B">—</td>
+  <td class="c-value r">976</td>
+  <td class="c-delta r flat">＝</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M62.5 14.3 L75.0 11.7 L87.5 9.2 L100.0 9.2" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="62.5" cy="14.3" r="1.6"/><circle class="dot now" cx="100.0" cy="9.2" r="1.6"/>
+</svg><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">6</i><i class="">5</i><i class="">4</i><i class="">4</i></span></td>
+  <td class="c-note"><span class="clamp2" title="下載 2.2M · 讚 1.4K · 12/05 發布">下載 2.2M · 讚 1.4K · 12/05 發布</span></td>
+</tr>
+<tr>
+  <td class="c-rank">05</td>
+  <td class="c-name"><a href="https://huggingface.co/baidu/Unlimited-SVG" target="_blank" rel="noopener noreferrer">baidu/Unlimited-SVG</a><span class="c-kind">多模態理解</span></td>
+  <td class="c-params" title="baidu/Unlimited-SVG｜總 3.3B（safetensors） · BF16 3.3B · MIT">3.3B</td>
+  <td class="c-value r">717</td>
+  <td class="c-delta r flat">＝</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M12.5 6.6 L25.0 4.1 L37.5 4.1 L50.0 6.6 L62.5 9.2 L75.0 14.3 L87.5 11.7 L100.0 11.7" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="12.5" cy="6.6" r="1.6"/><circle class="dot now" cx="100.0" cy="11.7" r="1.6"/>
+</svg><span class="form"><i class="miss">·</i><i class="top">3</i><i class="top">2</i><i class="top">2</i><i class="top">3</i><i class="">4</i><i class="">6</i><i class="">5</i><i class="">5</i></span></td>
+  <td class="c-note"><span class="clamp2" title="下載 35.1K · 讚 3.1K · 11/25 發布">下載 35.1K · 讚 3.1K · 11/25 發布</span></td>
+</tr>
+<tr>
+  <td class="c-rank">06</td>
+  <td class="c-name"><a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0" target="_blank" rel="noopener noreferrer">CohereLabs/cohere-transcribe-2.0</a><span class="c-kind">語音辨識</span></td>
+  <td class="c-params" title="CohereLabs/cohere-transcribe-2.0｜總 2.1B（safetensors） · BF16 2.1B · Apache-2.0 · 14 語（阿・德・el・英・西・法…）">2.1B</td>
+  <td class="c-value r">532</td>
+  <td class="c-delta r up"><span class="arw">▲</span>2</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M75.0 19.4 L87.5 19.4 L100.0 14.3" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="75.0" cy="19.4" r="1.6"/><circle class="dot now" cx="100.0" cy="14.3" r="1.6"/>
+</svg><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">8</i><i class="">8</i><i class="">6</i></span></td>
+  <td class="c-note"><span class="clamp2" title="下載 15K · 讚 769 · 12/04 發布">下載 15K · 讚 769 · 12/04 發布</span></td>
+</tr>
+<tr>
+  <td class="c-rank">07</td>
+  <td class="c-name"><a href="https://huggingface.co/ideogram-ai/Ideogram-4.6-dev" target="_blank" rel="noopener noreferrer">ideogram-ai/Ideogram-4.6-dev</a><span class="c-kind">圖像生成／編輯</span></td>
+  <td class="c-params" title="ideogram-ai/Ideogram-4.6-dev｜總 9.3B（safetensors） · BF16 9.3B · 自訂">9.3B</td>
+  <td class="c-value r">503</td>
+  <td class="c-delta r"><span class="debut">新</span></td>
+  <td class="c-spark" data-label="近 9 日名次"><span class="first-day">首日</span><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">7</i></span></td>
+  <td class="c-note"><span class="clamp2" title="下載 1.5K · 讚 629 · 12/01 發布">下載 1.5K · 讚 629 · 12/01 發布</span></td>
+</tr>
+<tr>
+  <td class="c-rank">08</td>
+  <td class="c-name"><a href="https://huggingface.co/Amazon-FMR/Ergo" target="_blank" rel="noopener noreferrer">Amazon-FMR/Ergo</a><span class="c-kind">文字生成</span></td>
+  <td class="c-params" title="Amazon-FMR/Ergo｜總 1.1T（safetensors） · UINT8 1.1T · BF16 20.9B · FP32 2.3B · 8-bit · 自訂 · 1 語（英） · 基底 Amazon-FMR/Ergo-bf16">1.1T</td>
+  <td class="c-value r">489</td>
+  <td class="c-delta r down"><span class="arw">▼</span>2</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M12.5 9.2 L25.0 1.5 L37.5 1.5 L50.0 4.1 L62.5 6.6 L75.0 6.6 L87.5 14.3 L100.0 19.4" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="12.5" cy="9.2" r="1.6"/><circle class="dot now" cx="100.0" cy="19.4" r="1.6"/>
+</svg><span class="form"><i class="miss">·</i><i class="">4</i><i class="top">1</i><i class="top">1</i><i class="top">2</i><i class="top">3</i><i class="top">3</i><i class="">6</i><i class="">8</i></span></td>
+  <td class="c-note"><span class="clamp2" title="下載 39.7K · 讚 3K · 11/23 發布">下載 39.7K · 讚 3K · 11/23 發布</span></td>
+</tr>
+<tr>
+  <td class="c-rank">09</td>
+  <td class="c-name"><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8" target="_blank" rel="noopener noreferrer">Qwen/Qwen4-35B-A3B-FP8</a><span class="c-kind">多模態理解</span></td>
+  <td class="c-params" title="Qwen/Qwen4-35B-A3B-FP8｜總 56.8B（safetensors）／啟用 3B · FP8 53.5B · BF16 3.3B · fp8 · Apache-2.0 · 基底 Qwen/Qwen4-35B-A3B">56.8B</td>
+  <td class="c-value r">486</td>
+  <td class="c-delta r flat">＝</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M87.5 21.9 L100.0 21.9" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="87.5" cy="21.9" r="1.6"/><circle class="dot now" cx="100.0" cy="21.9" r="1.6"/>
+</svg><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">9</i><i class="">9</i></span></td>
+  <td class="c-note"><span class="clamp2" title="下載 156.8K · 讚 908 · 12/03 發布">下載 156.8K · 讚 908 · 12/03 發布</span></td>
+</tr>
+<tr>
+  <td class="c-rank">10</td>
+  <td class="c-name"><a href="https://huggingface.co/Nanbeige/Nanbeige4.3-3B" target="_blank" rel="noopener noreferrer">Nanbeige/Nanbeige4.3-3B</a><span class="c-kind">文字生成</span></td>
+  <td class="c-params" title="Nanbeige/Nanbeige4.3-3B｜總 4.2B（safetensors） · BF16 4.2B · Apache-2.0 · 2 語（英・中） · 基底 Nanbeige/Nanbeige4.2-3B">4.2B</td>
+  <td class="c-value r">410</td>
+  <td class="c-delta r"><span class="debut">新</span></td>
+  <td class="c-spark" data-label="近 9 日名次"><span class="first-day">首日</span><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">10</i></span></td>
+  <td class="c-note"><span class="clamp2" title="下載 2.8K · 讚 626 · 12/08 發布">下載 2.8K · 讚 626 · 12/08 發布</span></td>
+</tr>
+  </tbody>
+</table>
+<p class="legend">走勢：近 9 個紀錄日的名次，虛線為第 1 名、實線為第 10 名；只有一天紀錄的項目以單點表示。</p>
+<p class="caveat">參數取自 repo 的 safetensors 索引（total 為該 repo 全部權重加總，同一 repo 放多種精度會重複計算）；沒有索引的 GGUF／diffusion repo 顯示「—」，避免從檔名亂猜。</p>
+
+</section>
+<section class="board" id="gh"><header class="board-head">
+  <span class="b-numeral">02</span>
+  <h2 class="b-name">GitHub</h2>
+  <p class="b-question">開發者的注意力在哪</p>
+  <div class="b-meta"><span>12 筆</span><a href="../board/gh.html">時序 →</a></div>
+</header>
+<table class="quotes quotes-gh">
+  <colgroup><col class="col-rank"><col class="col-name"><col class="col-value"><col class="col-delta"><col class="col-spark"><col class="col-note"></colgroup>
+  <thead><tr><th>名次</th><th>名稱</th><th class="r">今日 stars</th><th class="r">漲跌</th><th class="th-spark">近 9 日名次</th><th>備註</th></tr></thead>
+  <tbody>
+<tr>
+  <td class="c-rank">01</td>
+  <td class="c-name"><a href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener noreferrer">langbot-app/LangBot</a><span class="c-kind">Python</span></td>
+  
+  <td class="c-value r">832</td>
+  <td class="c-delta r up"><span class="arw">▲</span>7</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M87.5 16.1 L100.0 1.5" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="87.5" cy="16.1" r="1.6"/><circle class="dot now" cx="100.0" cy="1.5" r="1.6"/>
+</svg><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">8</i><i class="top">1</i></span></td>
+  <td class="c-note"><span class="clamp2" title="LangBot 是開源 IM 機器人平台，同一份程式碼把 LLM 接上 Discord、Slack、LINE、Telegram、WeChat 等十個平台，內建知識庫 RAG。">LangBot 是開源 IM 機器人平台，同一份程式碼把 LLM 接上 Discord、Slack、LINE、Telegram、WeChat 等十個平台，內建知識庫 RAG。</span></td>
+</tr>
+<tr>
+  <td class="c-rank">02</td>
+  <td class="c-name"><a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener noreferrer">magnitudedev/magnitude</a><span class="c-kind">Rust</span></td>
+  
+  <td class="c-value r">1,741</td>
+  <td class="c-delta r down"><span class="arw">▼</span>1</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M62.5 14.0 L75.0 22.4 L87.5 1.5 L100.0 3.6" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="62.5" cy="14.0" r="1.6"/><circle class="dot now" cx="100.0" cy="3.6" r="1.6"/>
+</svg><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">7</i><i class="">11</i><i class="top">1</i><i class="top">2</i></span></td>
+  <td class="c-note"><span class="clamp2" title="開源推論引擎，把模型分攤到 GPU、記憶體與 SSD，讓一般 Mac 與 PC 也能跑大模型，也支援純 CPU。會依使用頻率把 MoE 專家分層預取，並針對晶片編譯 kernel。">開源推論引擎，把模型分攤到 GPU、記憶體與 SSD，讓一般 Mac 與 PC 也能跑大模型，也支援純 CPU。會依使用頻率把 MoE 專家分層預取，並針對晶片編譯 kernel。</span></td>
+</tr>
+<tr>
+  <td class="c-rank">03</td>
+  <td class="c-name"><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">mksglu/context-mode</a><span class="c-kind">JavaScript</span></td>
+  
+  <td class="c-value r">438</td>
+  <td class="c-delta r up"><span class="arw">▲</span>3</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M87.5 12.0 L100.0 5.7" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="87.5" cy="12.0" r="1.6"/><circle class="dot now" cx="100.0" cy="5.7" r="1.6"/>
+</svg><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">6</i><i class="top">3</i></span></td>
+  <td class="c-note"><span class="clamp2" title="Context Mode 是免費本機外掛，把工具輸出擋在 coding agent 的上下文之外，完整結果留在本機 SQLite 索引，宣稱省下約 99% 位元組。">Context Mode 是免費本機外掛，把工具輸出擋在 coding agent 的上下文之外，完整結果留在本機 SQLite 索引，宣稱省下約 99% 位元組。</span></td>
+</tr>
+<tr>
+  <td class="c-rank">04</td>
+  <td class="c-name"><a href="https://github.com/forcedotcom/sf-skills" target="_blank" rel="noopener noreferrer">forcedotcom/sf-skills</a><span class="c-kind">Python</span></td>
+  
+  <td class="c-value r">6.0</td>
+  <td class="c-delta r"><span class="debut">新</span></td>
+  <td class="c-spark" data-label="近 9 日名次"><span class="first-day">首日</span><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">4</i></span></td>
+  <td class="c-note"><span class="clamp2" title="Salesforce 官方的 agent skills 與外掛庫，涵蓋 Agentforce、Apex 與 Flow。外掛能把 skills 與 MCP server 一起打包。">Salesforce 官方的 agent skills 與外掛庫，涵蓋 Agentforce、Apex 與 Flow。外掛能把 skills 與 MCP server 一起打包。</span></td>
+</tr>
+<tr>
+  <td class="c-rank">05</td>
+  <td class="c-name"><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">NousResearch/hermes-agent</a><span class="c-kind">Python</span></td>
+  
+  <td class="c-value r">384</td>
+  <td class="c-delta r"><span class="debut">新</span></td>
+  <td class="c-spark" data-label="近 9 日名次"><span class="first-day">首日</span><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">5</i></span></td>
+  <td class="c-note"><span class="clamp2" title="Nous Research 的自我改進 agent，內建學習迴圈，會從任務長出 skill 並自我修正。單一 gateway 同時接 Telegram、Discord、Slack。">Nous Research 的自我改進 agent，內建學習迴圈，會從任務長出 skill 並自我修正。單一 gateway 同時接 Telegram、Discord、Slack。</span></td>
+</tr>
+<tr>
+  <td class="c-rank">06</td>
+  <td class="c-name"><a href="https://github.com/hindsightai/hindsight" target="_blank" rel="noopener noreferrer">hindsightai/hindsight</a><span class="c-kind">Python</span></td>
+  
+  <td class="c-value r">2,235</td>
+  <td class="c-delta r down"><span class="arw">▼</span>2</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M87.5 7.8 L100.0 12.0" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="87.5" cy="7.8" r="1.6"/><circle class="dot now" cx="100.0" cy="12.0" r="1.6"/>
+</svg><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">4</i><i class="">6</i></span></td>
+  <td class="c-note"><span class="clamp2" title="Hindsight 是給 agent 的記憶系統，讓代理隨時間真的學會經驗，不只回想對話歷史。README 稱它在 LongMemEval 長期記憶基準拿下最佳成績。">Hindsight 是給 agent 的記憶系統，讓代理隨時間真的學會經驗，不只回想對話歷史。README 稱它在 LongMemEval 長期記憶基準拿下最佳成績。</span></td>
+</tr>
+<tr>
+  <td class="c-rank">07</td>
+  <td class="c-name"><a href="https://github.com/XiaomingX/ai-money-maker-handbook" target="_blank" rel="noopener noreferrer">XiaomingX/ai-money-maker-handbook</a><span class="c-kind">CSS</span></td>
+  
+  <td class="c-value r">1,184</td>
+  <td class="c-delta r up"><span class="arw">▲</span>4</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M87.5 22.4 L100.0 14.0" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="87.5" cy="22.4" r="1.6"/><circle class="dot now" cx="100.0" cy="14.0" r="1.6"/>
+</svg><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">11</i><i class="">7</i></span></td>
+  <td class="c-note"><span class="clamp2" title="這是一份 AI 副業賺錢的資料合集，收錄用 AI 兼職的方法、工具與平台，並開放社群投稿。除了案例清單，還整理了自媒體流量、賣工具、累積資產等起步建議。">這是一份 AI 副業賺錢的資料合集，收錄用 AI 兼職的方法、工具與平台，並開放社群投稿。除了案例清單，還整理了自媒體流量、賣工具、累積資產等起步建議。</span></td>
+</tr>
+<tr>
+  <td class="c-rank">08</td>
+  <td class="c-name"><a href="https://github.com/zed-industries/gpui" target="_blank" rel="noopener noreferrer">zed-industries/gpui</a><span class="c-kind">Rust</span></td>
+  
+  <td class="c-value r">948</td>
+  <td class="c-delta r"><span class="debut">新</span></td>
+  <td class="c-spark" data-label="近 9 日名次"><span class="first-day">首日</span><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">8</i></span></td>
+  <td class="c-note"><span class="clamp2" title="Zed 團隊開源的 Rust GPU 介面框架，桌面三平台與瀏覽器都能跑。宣告式 View 不用 virtual DOM，呼叫 cx.notify() 就重繪。">Zed 團隊開源的 Rust GPU 介面框架，桌面三平台與瀏覽器都能跑。宣告式 View 不用 virtual DOM，呼叫 cx.notify() 就重繪。</span></td>
+</tr>
+<tr>
+  <td class="c-rank">09</td>
+  <td class="c-name"><a href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener noreferrer">koala73/worldmonitor</a><span class="c-kind">TypeScript</span></td>
+  
+  <td class="c-value r">239</td>
+  <td class="c-delta r"><span class="debut">新</span></td>
+  <td class="c-spark" data-label="近 9 日名次"><span class="first-day">首日</span><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">9</i></span></td>
+  <td class="c-note"><span class="clamp2" title="開源的即時全球情勢儀表板，把新聞、地緣衝突、海運瓶頸與市場放進同一介面。內建 3D 地球與平面雙地圖引擎，可接 Ollama 本機模型。">開源的即時全球情勢儀表板，把新聞、地緣衝突、海運瓶頸與市場放進同一介面。內建 3D 地球與平面雙地圖引擎，可接 Ollama 本機模型。</span></td>
+</tr>
+<tr>
+  <td class="c-rank">10</td>
+  <td class="c-name"><a href="https://github.com/MiniMax-AI/minimax-code" target="_blank" rel="noopener noreferrer">MiniMax-AI/minimax-code</a><span class="c-kind">TypeScript</span></td>
+  
+  <td class="c-value r">201</td>
+  <td class="c-delta r"><span class="debut">新</span></td>
+  <td class="c-spark" data-label="近 9 日名次"><span class="first-day">首日</span><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">10</i></span></td>
+  <td class="c-note"><span class="clamp2" title="MiniMax 開源的 agentic 編碼工具，TUI、headless CLI 與 TS／Python SDK 共用同一 runtime。工具呼叫跑在 QuickJS 沙箱。">MiniMax 開源的 agentic 編碼工具，TUI、headless CLI 與 TS／Python SDK 共用同一 runtime。工具呼叫跑在 QuickJS 沙箱。</span></td>
+</tr>
+<tr>
+  <td class="c-rank">11</td>
+  <td class="c-name"><a href="https://github.com/elastic/elasticsearch" target="_blank" rel="noopener noreferrer">elastic/elasticsearch</a><span class="c-kind">Java</span></td>
+  
+  <td class="c-value r">238</td>
+  <td class="c-delta r up"><span class="arw">▲</span>1</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M75.0 18.2 L87.5 24.5 L100.0 22.4" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="75.0" cy="18.2" r="1.6"/><circle class="dot now" cx="100.0" cy="22.4" r="1.6"/>
+</svg><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">9</i><i class="">12</i><i class="">11</i></span></td>
+  <td class="c-note"><span class="clamp2" title="免費開源的分散式 RESTful 搜尋引擎，以 REST 介面提供全文檢索能力，常用於搜尋與資料分析。專案 README 這次抓不到，描述僅依 GitHub 原描述改寫。">免費開源的分散式 RESTful 搜尋引擎，以 REST 介面提供全文檢索能力，常用於搜尋與資料分析。專案 README 這次抓不到，描述僅依 GitHub 原描述改寫。</span></td>
+</tr>
+<tr>
+  <td class="c-rank">12</td>
+  <td class="c-name"><a href="https://github.com/PurpleDoubleD/locally-uncensored" target="_blank" rel="noopener noreferrer">PurpleDoubleD/locally-uncensored</a><span class="c-kind">TypeScript</span></td>
+  
+  <td class="c-value r">1,102</td>
+  <td class="c-delta r down"><span class="arw">▼</span>5</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M87.5 14.0 L100.0 24.5" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="87.5" cy="14.0" r="1.6"/><circle class="dot now" cx="100.0" cy="24.5" r="1.6"/>
+</svg><span class="form"><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="miss">·</i><i class="">7</i><i class="">12</i></span></td>
+  <td class="c-note"><span class="clamp2" title="Locally Uncensored 是桌面的本機 AI 工作室，對話、生圖、生影片與 coding agent 同一個 App，免 Docker、免終端機、免設定檔。">Locally Uncensored 是桌面的本機 AI 工作室，對話、生圖、生影片與 coding agent 同一個 App，免 Docker、免終端機、免設定檔。</span></td>
+</tr>
+  </tbody>
+</table>
+<p class="legend">走勢：近 9 個紀錄日的名次，虛線為第 1 名、實線為第 12 名；只有一天紀錄的項目以單點表示。</p>
+<p class="caveat">GitHub 依當日熱度決定榜單長度，今天 12 筆（不是固定 25 筆）。<br>「N stars today」是滾動窗估計值，不是當日累計：同一天抓兩次會變少（實測 1,723 → 1,527），而且它與榜單名次無關（六日實測 Spearman −0.07～−0.68）。要比較成長速度，請看下方的「增速」榜（本站自己量）。</p>
+
+</section>
+<section class="board" id="aa"><header class="board-head">
+  <span class="b-numeral">03</span>
+  <h2 class="b-name">Artificial Analysis</h2>
+  <p class="b-question">哪個模型真的強、又划算</p>
+  <div class="b-meta"><span>10 筆</span><a href="../board/aa.html">時序 →</a></div>
+</header>
+<table class="quotes quotes-aa">
+  <colgroup><col class="col-rank"><col class="col-name"><col class="col-value"><col class="col-delta"><col class="col-spark"><col class="col-note"></colgroup>
+  <thead><tr><th>名次</th><th>名稱</th><th class="r">II 分數</th><th class="r">漲跌</th><th class="th-spark">近 9 日名次</th><th>備註</th></tr></thead>
+  <tbody>
+<tr>
+  <td class="c-rank">01</td>
+  <td class="c-name"><a href="https://artificialanalysis.ai/models/claude-fable-5-2" target="_blank" rel="noopener noreferrer">Claude Fable 5.2 (Max, Default Fallback)</a><span class="c-kind">Anthropic</span></td>
+  
+  <td class="c-value r">64.8</td>
+  <td class="c-delta r flat">＝</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M0.0 1.5 L12.5 1.5 L25.0 1.5 L37.5 1.5 L50.0 1.5 L62.5 1.5 L75.0 1.5 L87.5 1.5 L100.0 1.5" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="0.0" cy="1.5" r="1.6"/><circle class="dot now" cx="100.0" cy="1.5" r="1.6"/>
+</svg><span class="form"><i class="top">1</i><i class="top">1</i><i class="top">1</i><i class="top">1</i><i class="top">1</i><i class="top">1</i><i class="top">1</i><i class="top">1</i><i class="top">1</i></span></td>
+  <td class="c-note"><span class="clamp2" title="$8 / $40 每百萬 token · 110 tok/s">$8 / $40 每百萬 token · 110 tok/s</span></td>
+</tr>
+<tr>
+  <td class="c-rank">02</td>
+  <td class="c-name"><a href="https://artificialanalysis.ai/models/claude-fable-5-2" target="_blank" rel="noopener noreferrer">Claude Fable 5.2 (Xhigh, Default Fallback)</a><span class="c-kind">Anthropic</span></td>
+  
+  <td class="c-value r">62.2</td>
+  <td class="c-delta r flat">＝</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M0.0 4.1 L12.5 4.1 L25.0 4.1 L37.5 4.1 L50.0 4.1 L62.5 4.1 L75.0 4.1 L87.5 4.1 L100.0 4.1" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="0.0" cy="4.1" r="1.6"/><circle class="dot now" cx="100.0" cy="4.1" r="1.6"/>
+</svg><span class="form"><i class="top">2</i><i class="top">2</i><i class="top">2</i><i class="top">2</i><i class="top">2</i><i class="top">2</i><i class="top">2</i><i class="top">2</i><i class="top">2</i></span></td>
+  <td class="c-note"><span class="clamp2" title="$8 / $40 每百萬 token · 111 tok/s">$8 / $40 每百萬 token · 111 tok/s</span></td>
+</tr>
+<tr>
+  <td class="c-rank">03</td>
+  <td class="c-name"><a href="https://artificialanalysis.ai/models/gpt-6-2-astra" target="_blank" rel="noopener noreferrer">GPT-6.2 Astra (Max)</a><span class="c-kind">OpenAI</span></td>
+  
+  <td class="c-value r">62.2</td>
+  <td class="c-delta r flat">＝</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M0.0 6.6 L12.5 6.6 L25.0 6.6 L37.5 6.6 L50.0 6.6 L62.5 6.6 L75.0 6.6 L87.5 6.6 L100.0 6.6" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="0.0" cy="6.6" r="1.6"/><circle class="dot now" cx="100.0" cy="6.6" r="1.6"/>
+</svg><span class="form"><i class="top">3</i><i class="top">3</i><i class="top">3</i><i class="top">3</i><i class="top">3</i><i class="top">3</i><i class="top">3</i><i class="top">3</i><i class="top">3</i></span></td>
+  <td class="c-note"><span class="clamp2" title="$8 / $40 每百萬 token · 40 tok/s">$8 / $40 每百萬 token · 40 tok/s</span></td>
+</tr>
+<tr>
+  <td class="c-rank">04</td>
+  <td class="c-name"><a href="https://artificialanalysis.ai/models/claude-fable-5-2" target="_blank" rel="noopener noreferrer">Claude Fable 5.2 (High, Default Fallback)</a><span class="c-kind">Anthropic</span></td>
+  
+  <td class="c-value r">61.9</td>
+  <td class="c-delta r flat">＝</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M0.0 9.2 L12.5 9.2 L25.0 9.2 L37.5 9.2 L50.0 9.2 L62.5 9.2 L75.0 9.2 L87.5 9.2 L100.0 9.2" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="0.0" cy="9.2" r="1.6"/><circle class="dot now" cx="100.0" cy="9.2" r="1.6"/>
+</svg><span class="form"><i class="">4</i><i class="">4</i><i class="">4</i><i class="">4</i><i class="">4</i><i class="">4</i><i class="">4</i><i class="">4</i><i class="">4</i></span></td>
+  <td class="c-note"><span class="clamp2" title="$8 / $40 每百萬 token · 108 tok/s">$8 / $40 每百萬 token · 108 tok/s</span></td>
+</tr>
+<tr>
+  <td class="c-rank">05</td>
+  <td class="c-name"><a href="https://artificialanalysis.ai/models/gpt-6-2-astra" target="_blank" rel="noopener noreferrer">GPT-6.2 Astra (Xhigh)</a><span class="c-kind">OpenAI</span></td>
+  
+  <td class="c-value r">61.8</td>
+  <td class="c-delta r flat">＝</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M0.0 11.7 L12.5 11.7 L25.0 11.7 L37.5 11.7 L50.0 11.7 L62.5 11.7 L75.0 11.7 L87.5 11.7 L100.0 11.7" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="0.0" cy="11.7" r="1.6"/><circle class="dot now" cx="100.0" cy="11.7" r="1.6"/>
+</svg><span class="form"><i class="">5</i><i class="">5</i><i class="">5</i><i class="">5</i><i class="">5</i><i class="">5</i><i class="">5</i><i class="">5</i><i class="">5</i></span></td>
+  <td class="c-note"><span class="clamp2" title="$8 / $40 每百萬 token · 38 tok/s">$8 / $40 每百萬 token · 38 tok/s</span></td>
+</tr>
+<tr>
+  <td class="c-rank">06</td>
+  <td class="c-name"><a href="https://artificialanalysis.ai/models/gemini-4-neon" target="_blank" rel="noopener noreferrer">Gemini 4 Neon (Xhigh)</a><span class="c-kind">Google</span></td>
+  
+  <td class="c-value r">61.5</td>
+  <td class="c-delta r flat">＝</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M0.0 14.3 L12.5 14.3 L25.0 14.3 L37.5 14.3 L50.0 14.3 L62.5 14.3 L75.0 14.3 L87.5 14.3 L100.0 14.3" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="0.0" cy="14.3" r="1.6"/><circle class="dot now" cx="100.0" cy="14.3" r="1.6"/>
+</svg><span class="form"><i class="">6</i><i class="">6</i><i class="">6</i><i class="">6</i><i class="">6</i><i class="">6</i><i class="">6</i><i class="">6</i><i class="">6</i></span></td>
+  <td class="c-note"><span class="clamp2" title="$3 / $15 每百萬 token · 105 tok/s">$3 / $15 每百萬 token · 105 tok/s</span></td>
+</tr>
+<tr>
+  <td class="c-rank">07</td>
+  <td class="c-name"><a href="https://artificialanalysis.ai/models/gpt-6-2-astra" target="_blank" rel="noopener noreferrer">GPT-6.2 Astra (High)</a><span class="c-kind">OpenAI</span></td>
+  
+  <td class="c-value r">60.3</td>
+  <td class="c-delta r flat">＝</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M0.0 16.8 L12.5 16.8 L25.0 16.8 L37.5 16.8 L50.0 16.8 L62.5 16.8 L75.0 16.8 L87.5 16.8 L100.0 16.8" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="0.0" cy="16.8" r="1.6"/><circle class="dot now" cx="100.0" cy="16.8" r="1.6"/>
+</svg><span class="form"><i class="">7</i><i class="">7</i><i class="">7</i><i class="">7</i><i class="">7</i><i class="">7</i><i class="">7</i><i class="">7</i><i class="">7</i></span></td>
+  <td class="c-note"><span class="clamp2" title="$8 / $40 每百萬 token · 37 tok/s">$8 / $40 每百萬 token · 37 tok/s</span></td>
+</tr>
+<tr>
+  <td class="c-rank">08</td>
+  <td class="c-name"><a href="https://artificialanalysis.ai/models/gemini-4-carbon" target="_blank" rel="noopener noreferrer">Gemini 4 Carbon (High)</a><span class="c-kind">Google</span></td>
+  
+  <td class="c-value r">60.1</td>
+  <td class="c-delta r flat">＝</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M0.0 19.4 L12.5 19.4 L25.0 19.4 L37.5 19.4 L50.0 19.4 L62.5 19.4 L75.0 19.4 L87.5 19.4 L100.0 19.4" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="0.0" cy="19.4" r="1.6"/><circle class="dot now" cx="100.0" cy="19.4" r="1.6"/>
+</svg><span class="form"><i class="">8</i><i class="">8</i><i class="">8</i><i class="">8</i><i class="">8</i><i class="">8</i><i class="">8</i><i class="">8</i><i class="">8</i></span></td>
+  <td class="c-note"><span class="clamp2" title="$4 / $20 每百萬 token · 73 tok/s">$4 / $20 每百萬 token · 73 tok/s</span></td>
+</tr>
+<tr>
+  <td class="c-rank">09</td>
+  <td class="c-name"><a href="https://artificialanalysis.ai/models/gemini-4-neon" target="_blank" rel="noopener noreferrer">Gemini 4 Neon (High)</a><span class="c-kind">Google</span></td>
+  
+  <td class="c-value r">59.8</td>
+  <td class="c-delta r flat">＝</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M0.0 21.9 L12.5 21.9 L25.0 21.9 L37.5 21.9 L50.0 21.9 L62.5 21.9 L75.0 21.9 L87.5 21.9 L100.0 21.9" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="0.0" cy="21.9" r="1.6"/><circle class="dot now" cx="100.0" cy="21.9" r="1.6"/>
+</svg><span class="form"><i class="">9</i><i class="">9</i><i class="">9</i><i class="">9</i><i class="">9</i><i class="">9</i><i class="">9</i><i class="">9</i><i class="">9</i></span></td>
+  <td class="c-note"><span class="clamp2" title="$3 / $15 每百萬 token · 107 tok/s">$3 / $15 每百萬 token · 107 tok/s</span></td>
+</tr>
+<tr>
+  <td class="c-rank">10</td>
+  <td class="c-name"><a href="https://artificialanalysis.ai/models/claude-opus-5-5" target="_blank" rel="noopener noreferrer">Claude Opus 5.5 (Max, Default Fallback)</a><span class="c-kind">Anthropic</span></td>
+  
+  <td class="c-value r">59.1</td>
+  <td class="c-delta r flat">＝</td>
+  <td class="c-spark" data-label="近 9 日名次"><svg viewBox="0 0 100 26" preserveAspectRatio="none" role="img" aria-label="名次走勢">
+<path class="axis" d="M0 25.0 H100" vector-effect="non-scaling-stroke"/>
+<path class="axis-top" d="M0 1 H100" vector-effect="non-scaling-stroke"/>
+<path class="line" d="M0.0 24.5 L12.5 24.5 L25.0 24.5 L37.5 24.5 L50.0 24.5 L62.5 24.5 L75.0 24.5 L87.5 24.5 L100.0 24.5" vector-effect="non-scaling-stroke"/>
+<circle class="dot first" cx="0.0" cy="24.5" r="1.6"/><circle class="dot now" cx="100.0" cy="24.5" r="1.6"/>
+</svg><span class="form"><i class="">10</i><i class="">10</i><i class="">10</i><i class="">10</i><i class="">10</i><i class="">10</i><i class="">10</i><i class="">10</i><i class="">10</i></span></td>
+  <td class="c-note"><span class="clamp2" title="$4 / $20 每百萬 token · 118 tok/s">$4 / $20 每百萬 token · 118 tok/s</span></td>
+</tr>
+  </tbody>
+</table>
+<p class="legend">走勢：近 9 個紀錄日的名次，虛線為第 1 名、實線為第 10 名；只有一天紀錄的項目以單點表示。</p>
+<p class="caveat">Artificial Analysis Intelligence Index v5.0.2 於 2026-11-24 上線：295 筆條目中僅 134 筆已評分，榜單仍在遷移，名次會劇烈變動。</p>
+<div class="events"><h3>今日異動</h3><ul><li><span class="k">文章</span><span><a href="https://artificialanalysis.ai/articles/aa-calendarbench" target="_blank" rel="noopener noreferrer">Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1</a></span></li><li><span class="k">新模型</span><span><a href="https://artificialanalysis.ai/models/mai-code-2-1" target="_blank" rel="noopener noreferrer">MAI Code 2.1（Microsoft）</a></span></li><li><span class="k">新模型</span><span><a href="https://artificialanalysis.ai/models/minimax-m4" target="_blank" rel="noopener noreferrer">MiniMax-M4 (Xhigh)（MiniMax） · II 41.6</a></span></li><li><span class="k">新模型</span><span><a href="https://artificialanalysis.ai/models/minimax-m4" target="_blank" rel="noopener noreferrer">MiniMax-M4 (High)（MiniMax） · II 40.2</a></span></li><li><span class="k">新模型</span><span><a href="https://artificialanalysis.ai/models/minimax-m4" target="_blank" rel="noopener noreferrer">MiniMax-M4 (Medium)（MiniMax） · II 41.3</a></span></li><li><span class="k">新模型</span><span><a href="https://artificialanalysis.ai/models/minimax-m4" target="_blank" rel="noopener noreferrer">MiniMax-M4 (Low)（MiniMax） · II 40.2</a></span></li></ul></div>
+</section>
+<section class="board" id="growth"><header class="board-head">
+  <span class="b-numeral">04</span>
+  <h2 class="b-name">增速</h2>
+  <p class="b-question">哪些專案真的在長，而不只是被看見</p>
+  <div class="b-meta"><span class="src">本站自行量測</span><a href="../board/growth.html">時序 →</a></div>
+</header>
+<h3 class="sub-head">穩定增速<span>實際經過 ≥2 日，用兩次量測的總星數差 ÷ 經過天數（本次 12 筆）</span></h3>
+<table class="quotes quotes-growth">
+  <colgroup><col class="col-rank"><col class="col-name"><col class="col-value"><col class="col-delta"><col class="col-value"><col class="col-spark"><col class="col-flag"></colgroup>
+  <thead><tr><th>名次</th><th>名稱</th><th class="r">總星數</th><th class="r">增量</th><th class="r">每日</th><th class="th-spark">總星數走勢</th><th>Trending</th></tr></thead>
+  <tbody><tr>
+  <td class="c-rank">01</td>
+  <td class="c-name"><a href="https://github.com/stablyai/orca" target="_blank" rel="noopener noreferrer">stablyai/orca</a><span class="c-kind">實測 7 日 · 6 次 · 建立 269 日</span></td>
+  <td class="c-value c-stars r">172,646</td>
+  <td class="c-delta r"><span class="up">+18,456</span></td>
+  <td class="c-value c-rate r">2,637</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L13.7 20.2 L27.4 18.1 L41.1 16.2 L54.9 10.7 L68.6 8.1 L82.3 5.7 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">02</td>
+  <td class="c-name"><a href="https://github.com/larpcity/larp" target="_blank" rel="noopener noreferrer">larpcity/larp</a><span class="c-kind">實測 3 日 · 4 次 · 建立 6 日</span></td>
+  <td class="c-value c-stars r">15,592</td>
+  <td class="c-delta r"><span class="up">+6,340</span></td>
+  <td class="c-value c-rate r">2,114</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L32.0 13.8 L64.0 7.5 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">03</td>
+  <td class="c-name"><a href="https://github.com/wrong-nebula/forma" target="_blank" rel="noopener noreferrer">wrong-nebula/forma</a><span class="c-kind">實測 7 日 · 6 次 · 建立 9 日</span></td>
+  <td class="c-value c-stars r">17,443</td>
+  <td class="c-delta r"><span class="up">+12,448</span></td>
+  <td class="c-value c-rate r">1,778</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L16.0 17.1 L32.0 14.0 L48.0 8.4 L64.0 6.9 L80.0 4.8 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">04</td>
+  <td class="c-name"><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener noreferrer">wrong-nebula/sculta</a><span class="c-kind">實測 3 日 · 4 次 · 建立 9 日</span></td>
+  <td class="c-value c-stars r">17,443</td>
+  <td class="c-delta r"><span class="up">+4,753</span></td>
+  <td class="c-value c-rate r">1,584</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L32.0 16.9 L64.0 9.3 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">05</td>
+  <td class="c-name"><a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener noreferrer">magnitudedev/magnitude</a><span class="c-kind">實測 3 日 · 4 次 · 建立 182 日</span></td>
+  <td class="c-value c-stars r">16,429</td>
+  <td class="c-delta r"><span class="up">+4,712</span></td>
+  <td class="c-value c-rate r">1,571</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L32.0 16.7 L64.0 9.7 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-on">在榜</span></td>
+</tr><tr>
+  <td class="c-rank">06</td>
+  <td class="c-name"><a href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener noreferrer">Niko1221/Strata</a><span class="c-kind">實測 3 日 · 4 次 · 建立 78 日</span></td>
+  <td class="c-value c-stars r">59,778</td>
+  <td class="c-delta r"><span class="up">+3,611</span></td>
+  <td class="c-value c-rate r">1,204</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L32.0 13.7 L64.0 8.1 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">07</td>
+  <td class="c-name"><a href="https://github.com/HKUDS/Game-Anything" target="_blank" rel="noopener noreferrer">HKUDS/Game-Anything</a><span class="c-kind">實測 3 日 · 4 次 · 建立 5 日</span></td>
+  <td class="c-value c-stars r">5,780</td>
+  <td class="c-delta r"><span class="up">+3,440</span></td>
+  <td class="c-value c-rate r">1,147</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L32.0 15.3 L64.0 9.2 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">08</td>
+  <td class="c-name"><a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener noreferrer">pingdotgg/t3code</a><span class="c-kind">實測 7 日 · 6 次 · 建立 306 日</span></td>
+  <td class="c-value c-stars r">95,855</td>
+  <td class="c-delta r"><span class="up">+7,354</span></td>
+  <td class="c-value c-rate r">1,051</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L13.7 19.7 L27.4 17.5 L41.1 15.6 L54.9 9.8 L68.6 7.6 L82.3 5.3 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">09</td>
+  <td class="c-name"><a href="https://github.com/morluto/rea" target="_blank" rel="noopener noreferrer">morluto/rea</a><span class="c-kind">實測 7 日 · 6 次 · 建立 241 日</span></td>
+  <td class="c-value c-stars r">495,722</td>
+  <td class="c-delta r"><span class="up">+7,206</span></td>
+  <td class="c-value c-rate r">1,029</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L13.7 19.6 L27.4 17.2 L41.1 15.1 L54.9 9.3 L68.6 7.0 L82.3 5.0 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">10</td>
+  <td class="c-name"><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank" rel="noopener noreferrer">VoltAgent/awesome-design-md</a><span class="c-kind">實測 7 日 · 6 次 · 建立 255 日</span></td>
+  <td class="c-value c-stars r">138,692</td>
+  <td class="c-delta r"><span class="up">+6,532</span></td>
+  <td class="c-value c-rate r">933</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L13.7 19.6 L27.4 17.7 L41.1 14.9 L54.9 7.3 L68.6 5.7 L82.3 4.3 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">11</td>
+  <td class="c-name"><a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">thesysdev/openui</a><span class="c-kind">實測 6 日 · 5 次 · 建立 739 日</span></td>
+  <td class="c-value c-stars r">22,430</td>
+  <td class="c-delta r"><span class="up">+5,262</span></td>
+  <td class="c-value c-rate r">877</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L24.0 9.8 L48.0 6.3 L72.0 4.3 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">12</td>
+  <td class="c-name"><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">mattpocock/skills</a><span class="c-kind">實測 7 日 · 6 次 · 建立 311 日</span></td>
+  <td class="c-value c-stars r">344,416</td>
+  <td class="c-delta r"><span class="up">+5,815</span></td>
+  <td class="c-value c-rate r">831</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L13.7 20.1 L27.4 18.2 L41.1 15.8 L54.9 9.3 L68.6 7.1 L82.3 5.1 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr></tbody>
+</table>
+<p class="legend">這是唯一可以互相比較的一區：每筆都至少隔了兩天才再量一次，日均不會被單日爆量放大。</p>
+<h3 class="sub-head">短期樣本<span>實測未滿 2 日，只能看趨勢，不要和上表比</span></h3><table class="quotes quotes-growth">
+  <colgroup><col class="col-rank"><col class="col-name"><col class="col-value"><col class="col-delta"><col class="col-value"><col class="col-spark"><col class="col-flag"></colgroup>
+  <thead><tr><th>名次</th><th>名稱</th><th class="r">總星數</th><th class="r">增量</th><th class="r">每日</th><th class="th-spark">總星數走勢</th><th>Trending</th></tr></thead>
+  <tbody><tr>
+  <td class="c-rank">01</td>
+  <td class="c-name"><a href="https://github.com/tiann/iDroid" target="_blank" rel="noopener noreferrer">tiann/iDroid</a><span class="c-kind">實測 1 日 · 2 次 · 建立 2 日</span></td>
+  <td class="c-value c-stars r">4,769</td>
+  <td class="c-delta r"><span class="up">+3,404</span></td>
+  <td class="c-value c-rate r">3,405</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">02</td>
+  <td class="c-name"><a href="https://github.com/RitOnchain/awesome-claude-trading" target="_blank" rel="noopener noreferrer">RitOnchain/awesome-claude-trading</a><span class="c-kind">實測 2 日 · 3 次 · 建立 3 日</span></td>
+  <td class="c-value c-stars r">4,190</td>
+  <td class="c-delta r"><span class="up">+3,677</span></td>
+  <td class="c-value c-rate r">1,839</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L48.0 6.2 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">03</td>
+  <td class="c-name"><a href="https://github.com/Misakago/langcore-live2d-studio" target="_blank" rel="noopener noreferrer">Misakago/langcore-live2d-studio</a><span class="c-kind">實測 1 日 · 2 次 · 建立 2 日</span></td>
+  <td class="c-value c-stars r">1,631</td>
+  <td class="c-delta r"><span class="up">+1,310</span></td>
+  <td class="c-value c-rate r">1,311</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">04</td>
+  <td class="c-name"><a href="https://github.com/hindsightai/hindsight" target="_blank" rel="noopener noreferrer">hindsightai/hindsight</a><span class="c-kind">實測 1 日 · 2 次 · 建立 407 日</span></td>
+  <td class="c-value c-stars r">69,638</td>
+  <td class="c-delta r"><span class="up">+1,305</span></td>
+  <td class="c-value c-rate r">1,306</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-on">在榜</span></td>
+</tr><tr>
+  <td class="c-rank">05</td>
+  <td class="c-name"><a href="https://github.com/XiaomingX/ai-money-maker-handbook" target="_blank" rel="noopener noreferrer">XiaomingX/ai-money-maker-handbook</a><span class="c-kind">實測 1 日 · 2 次 · 建立 759 日</span></td>
+  <td class="c-value c-stars r">10,952</td>
+  <td class="c-delta r"><span class="up">+1,282</span></td>
+  <td class="c-value c-rate r">1,282</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-on">在榜</span></td>
+</tr><tr>
+  <td class="c-rank">06</td>
+  <td class="c-name"><a href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener noreferrer">langbot-app/LangBot</a><span class="c-kind">實測 1 日 · 2 次 · 建立 1465 日</span></td>
+  <td class="c-value c-stars r">21,722</td>
+  <td class="c-delta r"><span class="up">+1,129</span></td>
+  <td class="c-value c-rate r">1,130</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-on">在榜</span></td>
+</tr><tr>
+  <td class="c-rank">07</td>
+  <td class="c-name"><a href="https://github.com/PurpleDoubleD/locally-uncensored" target="_blank" rel="noopener noreferrer">PurpleDoubleD/locally-uncensored</a><span class="c-kind">實測 1 日 · 2 次 · 建立 262 日</span></td>
+  <td class="c-value c-stars r">7,361</td>
+  <td class="c-delta r"><span class="up">+1,060</span></td>
+  <td class="c-value c-rate r">1,060</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-on">在榜</span></td>
+</tr><tr>
+  <td class="c-rank">08</td>
+  <td class="c-name"><a href="https://github.com/Covex-Code/covex-neuron" target="_blank" rel="noopener noreferrer">Covex-Code/covex-neuron</a><span class="c-kind">實測 2 日 · 3 次 · 建立 6 日</span></td>
+  <td class="c-value c-stars r">2,920</td>
+  <td class="c-delta r"><span class="up">+1,661</span></td>
+  <td class="c-value c-rate r">831</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L48.0 9.1 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">09</td>
+  <td class="c-name"><a href="https://github.com/skuza-oss/vodka" target="_blank" rel="noopener noreferrer">skuza-oss/vodka</a><span class="c-kind">實測 1 日 · 2 次 · 建立 5 日</span></td>
+  <td class="c-value c-stars r">1,186</td>
+  <td class="c-delta r"><span class="up">+829</span></td>
+  <td class="c-value c-rate r">829</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">10</td>
+  <td class="c-name"><a href="https://github.com/facebookresearch/universal-brain" target="_blank" rel="noopener noreferrer">facebookresearch/universal-brain</a><span class="c-kind">實測 1 日 · 2 次 · 建立 2 日</span></td>
+  <td class="c-value c-stars r">1,099</td>
+  <td class="c-delta r"><span class="up">+749</span></td>
+  <td class="c-value c-rate r">750</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">11</td>
+  <td class="c-name"><a href="https://github.com/ethanplusai/sellbird" target="_blank" rel="noopener noreferrer">ethanplusai/sellbird</a><span class="c-kind">實測 1 日 · 2 次 · 建立 274 日</span></td>
+  <td class="c-value c-stars r">10,324</td>
+  <td class="c-delta r"><span class="up">+547</span></td>
+  <td class="c-value c-rate r">547</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">12</td>
+  <td class="c-name"><a href="https://github.com/QwinkleTee/fastsh" target="_blank" rel="noopener noreferrer">QwinkleTee/fastsh</a><span class="c-kind">實測 2 日 · 3 次 · 建立 5 日</span></td>
+  <td class="c-value c-stars r">1,869</td>
+  <td class="c-delta r"><span class="up">+1,041</span></td>
+  <td class="c-value c-rate r">521</td>
+  <td class="c-spark" data-label="總星數"><svg viewBox="0 0 96 24" preserveAspectRatio="none" aria-hidden="true"><path class="axis" d="M0 23.0 H96" vector-effect="non-scaling-stroke"/><path class="line growth-l" d="M0.0 22.0 L48.0 8.4 L96.0 3.0" vector-effect="non-scaling-stroke"/><circle class="dot now" cx="96.0" cy="3.0" r="1.6"/></svg></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr></tbody>
+</table>
+<p class="legend">這裡取短期樣本的前 12 名；樣本太短時，一天的爆量會直接變成「每日」（例如剛加入追蹤、只跨了一次夜的專案）。</p>
+<h3 class="sub-head">新秀<span>還沒有歷史可差分，以總星數 ÷ 建立天數估計</span></h3><table class="quotes quotes-growth">
+  <colgroup><col class="col-rank"><col class="col-name"><col class="col-value"><col class="col-delta"><col class="col-value"><col class="col-spark"><col class="col-flag"></colgroup>
+  <thead><tr><th>名次</th><th>名稱</th><th class="r">總星數</th><th class="r">增量</th><th class="r">每日</th><th class="th-spark">總星數走勢</th><th>Trending</th></tr></thead>
+  <tbody><tr>
+  <td class="c-rank">01</td>
+  <td class="c-name"><a href="https://github.com/51bodila/quant-trading-math" target="_blank" rel="noopener noreferrer">51bodila/quant-trading-math</a><span class="c-kind">建立 2 日（2026/12/09）</span></td>
+  <td class="c-value c-stars r">3,023</td>
+  <td class="c-delta r"><span class="flat">—</span></td>
+  <td class="c-value c-rate r">1,512</td>
+  <td class="c-spark" data-label="總星數"><span class="first-day">1 日</span></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr><tr>
+  <td class="c-rank">02</td>
+  <td class="c-name"><a href="https://github.com/QwenLM/Qwen-SVG" target="_blank" rel="noopener noreferrer">QwenLM/Qwen-SVG</a><span class="c-kind">建立 3 日（2026/12/08）</span></td>
+  <td class="c-value c-stars r">1,385</td>
+  <td class="c-delta r"><span class="flat">—</span></td>
+  <td class="c-value c-rate r">462</td>
+  <td class="c-spark" data-label="總星數"><span class="first-day">1 日</span></td>
+  <td class="c-flag"><span class="badge-off">未上榜</span></td>
+</tr></tbody>
+</table>
+<p class="legend">建立 45 日內、只有一次量測的專案。這個數字偏樂觀（早期成長最快），用途是發現 trending 完全收不到的一群。</p>
+<div class="growth-alert"><b>今日點名：14 個專案在長，但不在 GitHub Trending。</b><span><a href="https://github.com/stablyai/orca" target="_blank" rel="noopener noreferrer">stablyai/orca</a>（近 7 日 +18,456，2,637★/日）、<a href="https://github.com/larpcity/larp" target="_blank" rel="noopener noreferrer">larpcity/larp</a>（近 3 日 +6,340，2,114★/日）、<a href="https://github.com/wrong-nebula/forma" target="_blank" rel="noopener noreferrer">wrong-nebula/forma</a>（近 7 日 +12,448，1,778★/日）、<a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener noreferrer">wrong-nebula/sculta</a>（近 3 日 +4,753，1,584★/日）、<a href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener noreferrer">Niko1221/Strata</a>（近 3 日 +3,611，1,204★/日）、<a href="https://github.com/HKUDS/Game-Anything" target="_blank" rel="noopener noreferrer">HKUDS/Game-Anything</a>（近 3 日 +3,440，1,147★/日）、<a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener noreferrer">pingdotgg/t3code</a>（近 7 日 +7,354，1,051★/日）、<a href="https://github.com/morluto/rea" target="_blank" rel="noopener noreferrer">morluto/rea</a>（近 7 日 +7,206，1,029★/日）、<a href="https://github.com/VoltAgent/awesome-design-md" target="_blank" rel="noopener noreferrer">VoltAgent/awesome-design-md</a>（近 7 日 +6,532，933★/日）、<a href="https://github.com/tiann/iDroid" target="_blank" rel="noopener noreferrer">tiann/iDroid</a>（跨夜 +3,404，3,405★/日）、<a href="https://github.com/RitOnchain/awesome-claude-trading" target="_blank" rel="noopener noreferrer">RitOnchain/awesome-claude-trading</a>（跨夜 +3,677，1,839★/日）、<a href="https://github.com/Misakago/langcore-live2d-studio" target="_blank" rel="noopener noreferrer">Misakago/langcore-live2d-studio</a>（跨夜 +1,310，1,311★/日）、<a href="https://github.com/51bodila/quant-trading-math" target="_blank" rel="noopener noreferrer">51bodila/quant-trading-math</a>（3,023★ 新秀，1,512★/日）、<a href="https://github.com/QwenLM/Qwen-SVG" target="_blank" rel="noopener noreferrer">QwenLM/Qwen-SVG</a>（1,385★ 新秀，462★/日）　Trending 每天只收 11–17 席，沒上榜不代表沒在長。</span></div>
+<p class="caveat">本站自己量：對 watchlist 內每個專案每天抓一次總星數，以「實際經過時間」的存量差算增量，不採用 GitHub Trending 顯示的 stars today。<br>今日追蹤 1766 個；827 個有 2 日以上實測（穩定增速）、49 個只有 1 次跨夜樣本、2 個尚無歷史（以總星數 ÷ 建立天數估）。三個分區的數字不能互相比大小。<br>Trending 每天只收 11–17 席，且名次與 stars today 無關（實測 Spearman −0.07 ~ −0.68）；「不在 trending」不代表沒在長。</p>
+</section>
+<footer class="foot wrap">
+  <div>
+    <h4>資料來源</h4>
+    <ul>
+      <li><a href="https://huggingface.co/models?sort=trending" target="_blank" rel="noopener noreferrer">HuggingFace</a> · 官方 trendingScore</li>
+      <li><a href="https://github.com/trending" target="_blank" rel="noopener noreferrer">GitHub Trending</a> · HTML 解析，非官方 API</li>
+      <li><a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener noreferrer">Artificial Analysis</a> · Intelligence Index</li>
+      <li><a href="https://docs.github.com/en/rest/repos/repos" target="_blank" rel="noopener noreferrer">GitHub REST API</a> · 本站自行每日量測總星數（增速榜）</li>
+    </ul>
+  </div>
+  <div>
+    <h4>怎麼讀</h4>
+    <p>名次為各榜單原始排序。漲跌比較前一個有紀錄的日期；走勢為近九日名次，線在上方代表名次較好。「新」表示本站紀錄中首次出現，不代表該項目當天才發布。</p>
+    <p>增速榜比較不一樣：那是本站每天自己抓 GitHub 總星數算出來的增量，不用 GitHub Trending 顯示的「stars today」（那是滾動窗估計值，同一天抓兩次會不一樣，也和榜單排序無關）。</p>
+  </div>
+  <div>
+    <h4>存檔</h4>
+    <p><a href="../d/2026-12-11.html">本期永久連結</a>　<a href="../archive.html">全部期數</a></p>
+    <p>每日台北時間自動更新；同一天的網址永遠代表同一天的紀錄。</p>
+  </div>
+</footer>
+</div>
+<script>(function(){var S=['','lg','xl'],N=['標準','大','特大'],sb=document.querySelector('.size-btn');if(sb){var lab=sb.querySelector('b');function cur(){var v=document.documentElement.dataset.size||'';var i=S.indexOf(v);return i<0?0:i}function draw(){var i=cur();lab.textContent=N[i];sb.setAttribute('aria-label','目前字級：'+N[i]+'，點一下切換')}draw();sb.addEventListener('click',function(){var i=(cur()+1)%3,n=S[i];if(n){document.documentElement.dataset.size=n}else{delete document.documentElement.dataset.size}try{if(n){localStorage.setItem('dt-size',n)}else{localStorage.removeItem('dt-size')}}catch(e){}draw()})}})();(function(){var b=document.querySelector('.theme-btn');if(!b)return;b.addEventListener('click',function(){var d=document.documentElement,n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;try{localStorage.setItem('dt-theme',n)}catch(e){}});var m=window.matchMedia('(prefers-color-scheme: dark)');m.addEventListener('change',function(e){try{if(localStorage.getItem('dt-theme'))return}catch(x){}document.documentElement.dataset.theme=e.matches?'dark':'light'})})()</script>
+</body>
+</html>
